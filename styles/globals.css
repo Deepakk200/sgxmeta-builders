@@ -1,0 +1,4 @@
+/* Global base. Design tokens land in E02 — keep this an empty shell for now. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

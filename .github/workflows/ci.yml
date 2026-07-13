@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: ESLint
+        run: pnpm lint
+      - name: Stylelint
+        run: pnpm lint:css
+      - name: Build
+        run: pnpm build
+
+  first-load-js:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build and capture First Load JS
+        id: build
+        run: |
+          pnpm build | tee build.log
+          FIRST_LOAD=$(grep -E "First Load JS shared by all" build.log | grep -oE "[0-9.]+ kB" | head -1)
+          echo "first_load=$FIRST_LOAD" >> "$GITHUB_OUTPUT"
+      - name: Comment First Load JS on PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const firstLoad = '${{ steps.build.outputs.first_load }}';
+            const body = `**First Load JS (shared): ${firstLoad}** — every performance budget is a delta against the baseline in docs/STATE.md (§12.1).`;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });

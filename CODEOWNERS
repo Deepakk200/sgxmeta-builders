@@ -1,0 +1,3 @@
+# content/legal/** requires a legal reviewer.
+# Uncomment and set the team handle to enforce:
+# content/legal/**  @your-org/legal
