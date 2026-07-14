@@ -1,0 +1,32 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * THE MANIFEST — Design Constitution tokens (CLAUDE.md).
+ * The authoritative palette + display face + motion primitives for the visual
+ * language. Imported LAST so it is the single source for these names. The E02
+ * OKLCH ramp still backs the semantic tokens (semantic.css aliases these); the
+ * contrast gate resolves these hex values directly (scripts/check-contrast.mjs).
+ *
+ * stylelint `color-no-hex` is disabled for THIS FILE ONLY: the Design Constitution
+ * authors its palette in hex, and the contrast gate reads that hex. Everywhere else,
+ * colour still goes through the OKLCH ramp — hex remains banned outside this file.
+ * ───────────────────────────────────────────────────────────────────────── */
+/* stylelint-disable color-no-hex, color-hex-length */
+:root {
+  /* Palette — light-first. Copper is a hairline accent ONLY (marks, rules), never a fill. */
+  --paper: #f8f8f6; /* page background, cool porcelain */
+  --paper-raised: #ffffff; /* cards, panels */
+  --ink: #101318; /* primary text; the one inverted section */
+  --ink-soft: #1a1f27; /* raised surfaces inside inverted sections */
+  --slate: #5a6270; /* secondary text, captions */
+  --mist: #e3e5e1; /* borders, dividers, 1px hairlines */
+  --ultramarine: #21329b; /* brand — links, primary CTA, active states, data strokes */
+  --ultramarine-veil: #21329b14; /* 8% wash — the ONLY tint allowed */
+  --copper: #b4703a; /* hairline accent ONLY: index marks, underlines, rules */
+  --error: #a32b2b; /* form errors ONLY — a 2px left border on the message; text stays --ink */
+
+  /* The display face is now Instrument Serif (was Newsreader). Body/utility unchanged. */
+  --font-display: var(--font-instrument-serif), ui-serif, georgia, 'Times New Roman', serif;
+
+  /* Motion + elevation primitives (§ Motion / Layout). One easing, one shadow step. */
+  --ease-manifest: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-1: 0 1px 2px #10131808;
+}

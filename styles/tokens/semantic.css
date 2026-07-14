@@ -1,0 +1,38 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * Tier 2 — SEMANTIC.  Blueprint §8.1.  Keyed by [data-theme]; dark is the default.
+ * Aliases Tier-1 primitives ONLY. Named for role, never appearance (§8.8).
+ * Carries the two ARB corrections (C-6) — DO NOT "fix" them back to symmetry.
+ * ───────────────────────────────────────────────────────────────────────── */
+:root,
+[data-theme='dark'] {
+  --surface: var(--ink-950);
+  --surface-raised: var(--ink-900);
+  --border-hairline: color-mix(in oklch, var(--ink-100) 8%, transparent);
+  --border-strong: color-mix(in oklch, var(--ink-100) 16%, transparent);
+  --text-primary: var(--ink-100);
+  --text-secondary: var(--ink-400);
+  --text-muted: var(--ink-500);
+  --accent: var(--brass-400);
+  --accent-bg: var(--brass-400);
+  --accent-contrast: var(--ink-950);
+  --focus-ring: var(--brass-400);
+}
+
+/* THE MANIFEST (Design Constitution, CLAUDE.md) is the authority for the light visual
+   language. The light semantic tokens now alias the Constitution palette (manifest.css);
+   the header/footer/buttons inherit porcelain + ultramarine with no brass left on the page.
+   The contrast gate resolves these hex tokens directly and re-verifies every pair (AA/AAA).
+   The dark theme above is retained as legacy (the Constitution defines no dark theme). */
+[data-theme='light'] {
+  --surface: var(--paper);
+  --surface-raised: var(--paper-raised);
+  --border-hairline: var(--mist);
+  --border-strong: var(--mist);
+  --text-primary: var(--ink);
+  --text-secondary: var(--slate);
+  --text-muted: var(--slate);
+  --accent: var(--ultramarine);
+  --accent-bg: var(--ultramarine);
+  --accent-contrast: var(--paper-raised);
+  --focus-ring: var(--ultramarine);
+}

@@ -1,0 +1,100 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * HERO (§01) motion + utilities. Token colours only — no hex.
+ * All entrance/on-view animations play ONCE on mount (the hero is above the fold),
+ * so no JS/observer is needed. The ambient connector dash is the site's ONLY infinite
+ * animation. Under prefers-reduced-motion everything shows its FINAL state immediately.
+ * ───────────────────────────────────────────────────────────────────────── */
+
+/* Orchestrated entrance: eyebrow → H1 → subhead → CTAs → metadata (60ms stagger via
+   inline animation-delay). `both` holds the from-state through the delay so each element
+   is hidden until its turn, then rises. */
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-rise {
+  animation: hero-rise 500ms var(--ease-manifest) both;
+}
+
+/* Panel B scope fills — grow left→right (scaleX, origin left). Segment length is the
+   inline width; scaleX animates it in. Staggered 80ms via inline animation-delay. */
+@keyframes hero-fill {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-fill {
+  transform-origin: left;
+  animation: hero-fill 700ms var(--ease-manifest) both;
+}
+
+/* Connectors draw themselves in (dashoffset → 0). Dasharray 300 ≥ each path length. */
+@keyframes hero-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-draw {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: hero-draw 900ms var(--ease-manifest) 250ms both;
+}
+
+/* The ONLY looping animation on the site: a 24px copper dash travelling A→C, 8s. */
+@keyframes hero-travel {
+  from {
+    stroke-dashoffset: 0;
+  }
+
+  to {
+    stroke-dashoffset: -324;
+  }
+}
+
+.hero-travel {
+  stroke-dasharray: 24 300;
+  animation: hero-travel 8s linear 1200ms infinite;
+}
+
+/* Mobile metadata strip: scrollable, no visible scrollbar (still keyboard-reachable). */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise,
+  .hero-fill,
+  .hero-draw {
+    animation: none;
+  }
+
+  .hero-fill {
+    transform: none;
+  }
+
+  .hero-draw {
+    stroke-dashoffset: 0;
+  }
+
+  .hero-travel {
+    display: none;
+  }
+}

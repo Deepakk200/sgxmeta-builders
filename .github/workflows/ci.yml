@@ -24,6 +24,8 @@ jobs:
         run: pnpm lint
       - name: Stylelint
         run: pnpm lint:css
+      - name: Contrast gate
+        run: pnpm check:contrast
       - name: Build
         run: pnpm build
 

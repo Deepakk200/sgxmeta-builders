@@ -1,4 +1,15 @@
-/* Global base. Design tokens land in E02 — keep this an empty shell for now. */
+/* Global base. The E02 design-token ladder is imported first, then Tailwind.
+   Tier 1 → Tier 2 → Tier 3, then motion and the forced-colors override layer. */
+@import url('./tokens/primitives.css');
+@import url('./tokens/semantic.css');
+@import url('./tokens/component.css');
+@import url('./tokens/typography.css');
+@import url('./tokens/motion.css');
+@import url('./tokens/forced-colors.css');
+@import url('./tokens/manifest.css'); /* Design Constitution — authoritative palette/display, loaded last */
+@import url('./hero.css'); /* Hero (§01) motion + utilities */
+@import url('./home.css'); /* Homepage §02–§03 reveal + column interaction */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

@@ -1,0 +1,248 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * HOMEPAGE §02–§03 — reveal-on-view + the §03 column interaction. Token colours only.
+ * All reduced-motion-guarded. Paired with components/motion/reveal.tsx.
+ * ───────────────────────────────────────────────────────────────────────── */
+
+/* Reveal-on-view (RevealGroup). Items start hidden ONLY once armed by JS, then transition in,
+   staggered by --i (60ms). Without JS there is no .reveal-armed, so everything stays visible. */
+.reveal-item {
+  transition:
+    opacity 500ms var(--ease-manifest),
+    transform 500ms var(--ease-manifest);
+  transition-delay: calc(var(--i, 0) * 60ms);
+}
+
+.reveal-armed .reveal-item {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.reveal-armed.reveal-in .reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+/* §03 — vertical rules BETWEEN columns (never a box); omitted at each row start. The row start
+   shifts with the responsive column count (mobile 1 · md 2 · lg 3 · xl 5). */
+.who-col::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: none;
+  width: 1px;
+  background: var(--mist);
+}
+
+@media (width >= 768px) {
+  .who-col::before {
+    display: block;
+  }
+
+  .who-col:nth-child(2n + 1)::before {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .who-col::before {
+    display: block;
+  }
+
+  .who-col:nth-child(3n + 1)::before {
+    display: none;
+  }
+}
+
+@media (width >= 1280px) {
+  .who-col::before {
+    display: block;
+  }
+
+  .who-col:nth-child(5n + 1)::before {
+    display: none;
+  }
+}
+
+/* §03 — reveal by contrast. Hover/focus a column: every column's body copy dims to 60%, then the
+   hovered/focused column's body is restored; its 2px ultramarine top bar draws in. Keyboard focus
+   (:focus-within) is identical to hover. The bar sits under class .who-bar. */
+.who-body {
+  transition: opacity 150ms var(--ease-manifest);
+}
+
+.who-row:hover .who-body,
+.who-row:focus-within .who-body {
+  opacity: 0.6;
+}
+
+.who-col:hover .who-body,
+.who-col:focus-within .who-body {
+  opacity: 1;
+}
+
+.who-bar {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 150ms var(--ease-manifest);
+}
+
+.who-col:hover .who-bar,
+.who-col:focus-within .who-bar {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    transition: none;
+  }
+
+  .reveal-armed .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+
+  .who-body,
+  .who-bar {
+    transition: none;
+  }
+}
+
+/* §04 — miniature artifact animations, triggered when the bento enters view (.reveal-in). Base
+   hidden states are gated on .reveal-armed, so artifacts are fully visible without JS / for
+   crawlers. Line/chip delays come from inline animation-delay. */
+@keyframes art-grow-x {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes art-grow-y {
+  from {
+    transform: scaleY(0);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes art-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes art-travel {
+  from {
+    left: 0;
+  }
+
+  to {
+    left: calc(100% - 6px);
+  }
+}
+
+.art-think {
+  transform-origin: left;
+}
+
+.reveal-armed .art-think {
+  transform: scaleX(0);
+}
+
+.reveal-in .art-think {
+  animation: art-grow-x 500ms var(--ease-manifest) 200ms forwards;
+}
+
+.reveal-armed .art-line {
+  opacity: 0;
+}
+
+.reveal-in .art-line {
+  animation: art-rise 400ms var(--ease-manifest) both;
+}
+
+.reveal-armed .art-chip {
+  opacity: 0;
+}
+
+.reveal-in .art-chip {
+  animation: art-rise 400ms var(--ease-manifest) 750ms forwards;
+}
+
+.art-bar {
+  transform-origin: bottom;
+}
+
+.reveal-armed .art-bar {
+  transform: scaleY(0);
+}
+
+.reveal-in .art-bar {
+  animation: art-grow-y 400ms var(--ease-manifest) both;
+}
+
+.art-dot {
+  left: 0;
+}
+
+.reveal-in .art-dot {
+  animation: art-travel 1200ms var(--ease-manifest) 300ms forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-think,
+  .art-line,
+  .art-chip,
+  .art-bar,
+  .art-dot {
+    animation: none;
+  }
+
+  .reveal-armed .art-think,
+  .reveal-armed .art-bar {
+    transform: none;
+  }
+
+  .reveal-armed .art-line,
+  .reveal-armed .art-chip {
+    opacity: 1;
+  }
+
+  .art-dot {
+    left: calc(100% - 6px);
+  }
+}
+
+/* FAQ deep-link flash — the targeted item flashes --ultramarine-veil and fades out once (1.2s). */
+@keyframes faq-flash {
+  from {
+    background-color: var(--ultramarine-veil);
+  }
+
+  to {
+    background-color: transparent;
+  }
+}
+
+.faq-flash {
+  animation: faq-flash 1200ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-flash {
+    animation: none;
+  }
+}

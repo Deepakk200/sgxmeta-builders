@@ -1,0 +1,24 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * Tier 3 — COMPONENT.  Blueprint §8.1.
+ * Aliases Tier 2 (semantic) ONLY. This is the tier a component reaches for.
+ * Control heights and the button/input/rule tokens the design system consumes.
+ * ───────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Buttons (§8.5). primary is Apply, and Apply only. */
+  --button-primary-bg: var(--accent-bg);
+  --button-primary-fg: var(--accent-contrast);
+  --button-secondary-border: var(--border-strong);
+
+  /* Control heights (§8.3). All divisible by 8. lg is the hero CTA only. */
+  --control-height-sm: 40px;
+  --control-height-md: 48px;
+  --control-height-lg: 56px;
+
+  /* The ruled input (§8.6): bottom border only, no box. */
+  --input-border-rest: var(--border-hairline);
+  --input-border-hover: var(--border-strong);
+  --input-border-focus: var(--accent);
+
+  /* The hairline, as a component element (Rule). */
+  --rule-color: var(--border-hairline);
+}

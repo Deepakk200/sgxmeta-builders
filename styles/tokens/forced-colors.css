@@ -1,0 +1,26 @@
+/* ───────────────────────────────────────────────────────────────────────────
+ * FORCED COLORS — a DESIGNED mode, not a patch.  Blueprint §8.1 (C-7).
+ * Our whole structure is 8%-opacity hairlines and bottom-border-only inputs;
+ * both effectively vanish in Windows High Contrast. This restates the same
+ * design in a palette we do not control. The ruled input becomes a box on
+ * purpose — the metaphor bends so the user can see the field.
+ * ───────────────────────────────────────────────────────────────────────── */
+@media (forced-colors: active) {
+  :root {
+    --surface: Canvas;
+    --surface-raised: Canvas;
+    --border-hairline: CanvasText;
+    --border-strong: CanvasText;
+    --text-primary: CanvasText;
+    --text-secondary: CanvasText;
+    --text-muted: GrayText;
+    --accent: LinkText;
+    --focus-ring: Highlight;
+    --rule-color: CanvasText;
+
+    /* The ruled input gains a real border on all four sides. */
+    --input-border-rest: ButtonBorder;
+    --input-border-hover: ButtonBorder;
+    --input-border-focus: Highlight;
+  }
+}
