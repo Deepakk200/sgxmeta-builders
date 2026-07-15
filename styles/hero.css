@@ -2,16 +2,14 @@
  * HERO (§01) motion + utilities. Token colours only — no hex, no box-shadow.
  * The hero is above the fold, so its ONE orchestration plays once on mount (no JS,
  * no observer). Then NOTHING moves — no loop, no pulse, no drift. Under
- * prefers-reduced-motion the final state renders instantly: the idea rests on
- * Support, every node is lit, every word is --ink, the copper underline is drawn.
+ * prefers-reduced-motion the final state renders instantly (the copper hairline drawn).
  *
- * The passage is a METAPHOR, not a progress bar: an --ultramarine "idea" travels
- * the rail and lights each node/word as it passes; it carries no percentage.
+ * The anchor is a single manifest line-item: IDEA → SHIPPED PRODUCT, joined by one
+ * copper hairline that draws left→right as the idea passes through. Not a progress bar.
  *
- * Timeline (delays inline or via --i in hero.tsx):
+ * Timeline (delays inline in hero.tsx):
  *   eligibility fade 0 · H1 line 1 clip-rise 80 · line 2 180 · subhead 420 · CTAs 520
- *   passage rail draw + labels/words fade 640(+40·i) · idea travels 1000→2600
- *   (nodes/words light at 1000+320·i) · copper underline draws 2400.
+ *   anchor fades up 640 · copper hairline draws 900→1500. Then stillness.
  * ───────────────────────────────────────────────────────────────────────── */
 
 /* ── Zone 1 entrance ─────────────────────────────────────────────────────── */
@@ -61,64 +59,15 @@
   animation: hero-up 500ms var(--ease-manifest) both;
 }
 
-/* ── Zone 2 · The Passage ─────────────────────────────────────────────────── */
+/* ── Zone 2 · The manifest line-item ──────────────────────────────────────── */
 
-/* Names, ticks: fade in, staggered 40ms by --i. */
-@keyframes p-fade {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
+/* The framed row fades up after the CTAs settle. */
+.hero-anchor {
+  animation: hero-up 500ms var(--ease-manifest) both;
 }
 
-.p-item {
-  animation: p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both;
-}
-
-/* Nodes: fade in, then LIGHT UP (fill --ultramarine, border → --ink) as the idea passes. */
-@keyframes p-node-light {
-  from {
-    background-color: var(--paper-raised);
-    border-color: var(--mist);
-  }
-
-  to {
-    background-color: var(--ultramarine);
-    border-color: var(--ink);
-  }
-}
-
-.p-node {
-  animation:
-    p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both,
-    p-node-light 300ms var(--ease-manifest) calc(1000ms + var(--i, 0) * 320ms) both;
-}
-
-/* Artifact words: base --slate, fade in, then brighten to --ink as the idea passes. */
-@keyframes p-word-light {
-  from {
-    color: var(--slate);
-  }
-
-  to {
-    color: var(--ink);
-  }
-}
-
-.p-word {
-  color: var(--slate);
-  animation:
-    p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both,
-    p-word-light 300ms var(--ease-manifest) calc(1000ms + var(--i, 0) * 320ms) both;
-}
-
-/* Rails draw once (scale from the start edge). */
-@keyframes p-draw-x {
+/* The copper hairline — the passage — draws once left→right, then rests. */
+@keyframes hero-rule-draw {
   from {
     transform: scaleX(0);
   }
@@ -128,124 +77,25 @@
   }
 }
 
-@keyframes p-draw-y {
-  from {
-    transform: scaleY(0);
-  }
-
-  to {
-    transform: scaleY(1);
-  }
-}
-
-.p-rail-h {
+.hero-rule {
   transform-origin: left;
-  animation: p-draw-x 600ms var(--ease-manifest) 640ms both;
-}
-
-.p-rail-v {
-  transform-origin: top;
-  animation: p-draw-y 600ms var(--ease-manifest) 640ms both;
-}
-
-/* The copper underline draws as the idea lands, then stops. */
-.p-underline-h {
-  transform-origin: left;
-  animation: p-draw-x 400ms var(--ease-manifest) 2400ms both;
-}
-
-.p-underline-v {
-  transform-origin: top;
-  animation: p-draw-y 400ms var(--ease-manifest) 2400ms both;
-}
-
-/* The travelling idea — a square in transit from the first node to the last. It rests on Support. */
-@keyframes p-travel-h {
-  0% {
-    left: 8.333%;
-    opacity: 0;
-  }
-
-  5% {
-    opacity: 1;
-  }
-
-  100% {
-    left: 91.667%;
-    opacity: 1;
-  }
-}
-
-@keyframes p-travel-v {
-  0% {
-    top: 8.333%;
-    opacity: 0;
-  }
-
-  5% {
-    opacity: 1;
-  }
-
-  100% {
-    top: 91.667%;
-    opacity: 1;
-  }
-}
-
-.p-square-h {
-  animation: p-travel-h 1600ms var(--ease-manifest) 1000ms both;
-}
-
-.p-square-v {
-  animation: p-travel-v 1600ms var(--ease-manifest) 1000ms both;
+  animation: hero-rule-draw 600ms var(--ease-manifest) 900ms both;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-fade,
   .hero-line,
   .hero-up,
-  .p-item,
-  .p-node,
-  .p-word,
-  .p-rail-h,
-  .p-rail-v,
-  .p-underline-h,
-  .p-underline-v,
-  .p-square-h,
-  .p-square-v {
+  .hero-anchor,
+  .hero-rule {
     animation: none;
   }
 
   .hero-line,
   .hero-up,
-  .p-item,
-  .p-rail-h,
-  .p-rail-v,
-  .p-underline-h,
-  .p-underline-v {
+  .hero-anchor,
+  .hero-rule {
     opacity: 1;
     transform: none;
-  }
-
-  /* Final state: the passage complete. */
-  .p-node {
-    opacity: 1;
-    background-color: var(--ultramarine);
-    border-color: var(--ink);
-  }
-
-  .p-word {
-    opacity: 1;
-    color: var(--ink);
-  }
-
-  .p-square-h {
-    left: 91.667%;
-    opacity: 1;
-  }
-
-  .p-square-v {
-    top: 91.667%;
-    opacity: 1;
   }
 }

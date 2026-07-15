@@ -40,12 +40,14 @@ export function WhatWeBuild() {
 }
 
 // ── §05 — Builder Journey ────────────────────────────────────────────────────────────────────
-// An editorial index of the six-stage sequence — NOT a timeline. Per the Manifest concept the
-// order carries real information, so the numbers stay; but reading order (not a rail, node, or
-// connector) is what implies the passage. A split masthead (serif heading left, one paragraph
-// right) sits above six columns divided by hairline vertical rules (≥xl) and set at slightly
-// different heights for rhythm. Copper is the single accent — the stage marks and the eyebrow rule,
-// nothing filled. Hover raises a column 2px, darkens its rule, and lifts its body copy to full ink.
+// A genuine ORDERED PASSAGE — deliberately a spine, overriding the old "NOT a timeline" note. §03
+// is now an unordered directory, so §05 leans fully into sequence so the two never read alike: a
+// single 1px --mist rail runs through six nodes, left-to-right on desktop (≥xl) and top-to-bottom
+// on mobile (<xl). Each node (10px, 1px --mist border, --paper-raised fill, square) is captioned
+// with its copper ordinal, name, meta, and copy. The first node (Idea) is the one --ultramarine
+// mark — a restrained "start here"; copper stays hairline-only (ordinals). Motion: the masthead
+// reveals, then the six stages stagger in reading order (0.06s). Reduced-motion → full rail, all
+// nodes present. The connected nodes are what make this a journey and §03 a directory.
 const STAGES = [
   { n: '01', name: 'Idea', meta: 'By referral', copy: 'You submit the problem, not a spec. A referral or an existing Sagnex account is the way in.' },
   { n: '02', name: 'Review', meta: 'Five working days', copy: 'We weigh feasibility, scope, and fit — then tell you plainly whether it belongs here.' },
@@ -54,8 +56,11 @@ const STAGES = [
   { n: '05', name: 'Launch', meta: 'Deploy & handover', copy: 'We deploy, migrate, hand over the keys, and leave the documentation behind.' },
   { n: '06', name: 'Support', meta: 'After launch', copy: 'The program does not end at launch. What we build stays supported, and stays yours.' },
 ];
-// Subtle vertical stagger (px, ≥xl only). Smaller = higher; a bounded wave, never a stair.
-const STAGGER = [24, 48, 0, 40, 12, 32];
+
+// One node per stage. The first (Idea) carries the single --ultramarine "start" mark; the rest are
+// the neutral raised fill. Square (0px) to sit crisply on the hairline rail.
+const nodeClass = (first: boolean) =>
+  `block h-[10px] w-[10px] border ${first ? 'border-ink bg-ultramarine' : 'border-mist bg-paper-raised'}`;
 
 export function BuilderJourney() {
   return (
@@ -77,32 +82,44 @@ export function BuilderJourney() {
             written down.
           </p>
         </div>
+      </RevealGroup>
 
-        {/* Six columns. Reading order carries the sequence; hairline rules divide them (≥xl). The
-            stagger lives on an inner element so the dividers stay full-height and even. */}
-        <ol
-          className="reveal-item mt-24 grid grid-cols-1 gap-x-6 gap-y-14 md:mt-32 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 xl:gap-y-0"
-          style={v({ '--i': 2 })}
-        >
-          {STAGES.map((s, i) => (
-            <li
-              key={s.n}
-              style={v({ '--stagger': `${STAGGER[i]}px` })}
-              className="group border-mist transition-[border-color] duration-150 ease-manifest xl:border-l xl:pl-6 xl:first:border-l-0 xl:first:pl-0 xl:hover:[border-color:color-mix(in_srgb,var(--ink)_18%,transparent)]"
-            >
-              <div className="transition-transform duration-150 ease-manifest group-hover:-translate-y-0.5 xl:[padding-top:var(--stagger)]">
-                <div aria-hidden="true" className="font-mono text-[11px] tracking-[0.18em] text-copper">
+      <RevealGroup>
+        {/* Desktop — a horizontal spine: one rail through six captioned nodes (≥xl). */}
+        <div className="relative mt-24 hidden md:mt-28 xl:block">
+          <span aria-hidden="true" className="absolute left-[8.333%] right-[8.333%] top-[4px] h-px bg-mist" />
+          <ol className="flex">
+            {STAGES.map((s, i) => (
+              <li
+                key={s.n}
+                style={v({ '--i': i })}
+                className="reveal-item relative flex flex-1 flex-col items-center px-3 text-center"
+              >
+                <span aria-hidden="true" className={`relative z-10 ${nodeClass(i === 0)}`} />
+                <span aria-hidden="true" className="mt-6 font-mono text-[11px] tracking-[0.18em] text-copper">
                   {s.n}
-                </div>
-                <h3 className="mt-4 text-[20px] font-medium leading-tight tracking-[-0.01em] text-ink">
-                  {s.name}
-                </h3>
-                <p className="mt-3 max-w-[32ch] text-[15px] leading-relaxed text-slate transition-colors duration-150 ease-manifest group-hover:text-ink">
-                  {s.copy}
-                </p>
-                <div className="mt-6 font-mono text-[10px] uppercase tracking-[0.16em] text-slate">
-                  {s.meta}
-                </div>
+                </span>
+                <h3 className="mt-3 text-[20px] font-medium leading-tight tracking-[-0.01em] text-ink">{s.name}</h3>
+                <span className="mt-2 font-mono text-[10px] uppercase tracking-[0.16em] text-slate">{s.meta}</span>
+                <p className="mt-3 max-w-[26ch] text-[15px] leading-relaxed text-slate">{s.copy}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        {/* Mobile/tablet — the same passage as a vertical spine: rail down the left (<xl). */}
+        <ol className="relative mt-16 xl:hidden">
+          {STAGES.map((s, i) => (
+            <li key={s.n} style={v({ '--i': i })} className="reveal-item relative flex gap-5 pb-12 last:pb-0">
+              {i < STAGES.length - 1 && (
+                <span aria-hidden="true" className="absolute left-[4px] top-[9px] bottom-0 w-px bg-mist" />
+              )}
+              <span aria-hidden="true" className={`relative z-10 mt-1 shrink-0 ${nodeClass(i === 0)}`} />
+              <div className="min-w-0 pb-1">
+                <span aria-hidden="true" className="font-mono text-[11px] tracking-[0.18em] text-copper">{s.n}</span>
+                <h3 className="mt-2 text-[20px] font-medium leading-tight tracking-[-0.01em] text-ink">{s.name}</h3>
+                <span className="mt-1 block font-mono text-[10px] uppercase tracking-[0.16em] text-slate">{s.meta}</span>
+                <p className="mt-3 max-w-[46ch] text-[15px] leading-relaxed text-slate">{s.copy}</p>
               </div>
             </li>
           ))}

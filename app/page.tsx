@@ -1,10 +1,9 @@
 import { generateMetadataFor } from '@/config/routes';
 import { Hairline } from '@/components/layout/rule';
-import { IndexSpine } from '@/components/layout/index-spine';
 import { Hero } from './_home/hero';
 import { WhyThisProgram, WhoCanApply } from './_home/sections';
 import { WhatWeBuild, BuilderJourney } from './_home/build-journey';
-import { FeaturedShowcase } from './_home/showcase';
+import { Handover } from './_home/showcase';
 import { ApplicationPreview } from './_home/application-preview';
 import { Faq } from './_home/faq';
 
@@ -14,13 +13,10 @@ export function generateMetadata() {
 
 // `/` — THE MANIFEST homepage shell (Design Constitution, CLAUDE.md). Nine sections in order; this
 // pass lays the structure — real eyebrows, real H2s, one-line intros, correct type + 96/160 rhythm.
-// The index spine tracks the six content sections (#program…#apply). Body content lands in later
-// prompts. Copy is declarative, from the Constitution's source of truth — no lorem, no hype.
+// Copy is declarative, from the Constitution's source of truth — no lorem, no hype.
 export default function Home() {
   return (
     <main id="main">
-      <IndexSpine />
-
       {/* 01 — Hero (app/_home/hero.tsx): asymmetric editorial, orchestrated entrance, visualization. */}
       <Hero />
 
@@ -46,8 +42,9 @@ export default function Home() {
 
       <Hairline />
 
-      {/* 06 — Featured Showcase (app/_home/showcase.tsx): the one inverted (--ink) section. */}
-      <FeaturedShowcase />
+      {/* 06 — The Handover (app/_home/showcase.tsx): LIGHT/warm ownership payoff. The one inverted
+          (--ink) section now lives in §04 Builder OS. */}
+      <Handover />
 
       <Hairline />
 
