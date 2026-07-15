@@ -1,0 +1,131 @@
+[    3142ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25630
+[  649204ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[  651026ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[  651066ms] [LOG] [Fast Refresh] done in 39ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[  654522ms] [LOG] [Fast Refresh] done in 3496ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1054694ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1055444ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1055577ms] [LOG] [Fast Refresh] done in 133ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1055921ms] [LOG] [Fast Refresh] done in 477ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1157374ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1158437ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1158589ms] [LOG] [Fast Refresh] done in 151ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1159178ms] [LOG] [Fast Refresh] done in 741ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1172483ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1174205ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1174255ms] [LOG] [Fast Refresh] done in 50ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1175293ms] [LOG] [Fast Refresh] done in 1089ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1257826ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1258908ms] [LOG] [Fast Refresh] done in 1081ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1327865ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1329896ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1330162ms] [LOG] [Fast Refresh] done in 265ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1330553ms] [LOG] [Fast Refresh] done in 657ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1375858ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1376376ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1376504ms] [LOG] [Fast Refresh] done in 127ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1377057ms] [LOG] [Fast Refresh] done in 681ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1387098ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[ 1388615ms] [ERROR] ./app/_home/builder-os.tsx
+Error:   x Expected '</', got 'jsx text (
+  |
+  |         )'
+     ,-[C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\app\_home\builder-os.tsx:375:1]
+ 372 |                   </button>
+ 373 |                 );
+ 374 |               })}
+ 375 | ,->         </nav>
+ 376 | |   
+ 377 | `->         {/* center workspace — morphs */}
+ 378 |             <div id={panelId} role="tabpanel" aria-labelledby={tabId(stage)} className="relative min-h-0 min-w-0 overflow-hidden">
+ 379 |               <AnimatePresence mode="wait">
+ 380 |                 <m.div key={current.id} initial={{ opacity: 0, y: 10, scale: 0.99 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -10, scale: 0.99 }} transition={{ duration: 0.34, ease: EASE }} className="h-full w-full">
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/_home/builder-os.tsx
+./app/_home/build-journey.tsx
+./app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:56
+[ 1389481ms] [LOG] {file: Object} @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/next-devtools/index.js:1630
+[ 1397390ms] [LOG] [Fast Refresh] done in 10291ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1397654ms] [LOG] [Fast Refresh] done in 10556ms @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[ 1397976ms] [ERROR] ./app/_home/builder-os.tsx
+Error:   x Expected '</', got 'jsx text (
+  |
+  |         )'
+     ,-[C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\app\_home\builder-os.tsx:375:1]
+ 372 |                   </button>
+ 373 |                 );
+ 374 |               })}
+ 375 | ,->         </nav>
+ 376 | |   
+ 377 | `->         {/* center workspace — morphs */}
+ 378 |             <div id={panelId} role="tabpanel" aria-labelledby={tabId(stage)} className="relative min-h-0 min-w-0 overflow-hidden">
+ 379 |               <AnimatePresence mode="wait">
+ 380 |                 <m.div key={current.id} initial={{ opacity: 0, y: 10, scale: 0.99 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -10, scale: 0.99 }} transition={{ duration: 0.34, ease: EASE }} className="h-full w-full">
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/_home/builder-os.tsx
+./app/_home/build-journey.tsx
+./app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:56
+[ 1397982ms] [LOG] {file: Object} @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/next-devtools/index.js:1630
+[ 1398324ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=_mjR7ylJSLpkZcZ3:0
+[ 1398718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=_mjR7ylJSLpkZcZ3:0
+[ 1399475ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=_mjR7ylJSLpkZcZ3:0
+[ 1399668ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1400089ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/react-dom@19.2.7_react@19.2.7/node_modules/react-dom/cjs/react-dom-client.development.js:28004
+[ 1400311ms] ModuleBuildError: Module build failed (from ./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   x Expected '</', got 'jsx text (
+  |
+  |         )'
+     ,-[C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\app\_home\builder-os.tsx:375:1]
+ 372 |                   </button>
+ 373 |                 );
+ 374 |               })}
+ 375 | ,->         </nav>
+ 376 | |   
+ 377 | `->         {/* center workspace — morphs */}
+ 378 |             <div id={panelId} role="tabpanel" aria-labelledby={tabId(stage)} className="relative min-h-0 min-w-0 overflow-hidden">
+ 379 |               <AnimatePresence mode="wait">
+ 380 |                 <m.div key={current.id} initial={{ opacity: 0, y: 10, scale: 0.99 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -10, scale: 0.99 }} transition={{ duration: 0.34, ease: EASE }} className="h-full w-full">
+     `----
+
+
+Caused by:
+    Syntax Error
+    at processResult (file://C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\node_modules\.pnpm\next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7\node_modules\next\dist\compiled\webpack\bundle5.js:29:407086)
+    at <unknown> (file://C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\node_modules\.pnpm\next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7\node_modules\next\dist\compiled\webpack\bundle5.js:29:408881)
+    at <unknown> (file://C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\node_modules\.pnpm\next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:8645)
+    at <unknown> (file://C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\node_modules\.pnpm\next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:5019)
+    at r.callback (file://C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\node_modules\.pnpm\next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:4039)
+[ 1400305ms] [LOG] [HMR] connected @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/pages/websocket.js:45
+[ 1400310ms] [ERROR] ./app/_home/builder-os.tsx
+Error:   x Expected '</', got 'jsx text (
+  |
+  |         )'
+     ,-[C:\Users\nagir\Desktop\Builder-Program\sgxmeta-builders\app\_home\builder-os.tsx:375:1]
+ 372 |                   </button>
+ 373 |                 );
+ 374 |               })}
+ 375 | ,->         </nav>
+ 376 | |   
+ 377 | `->         {/* center workspace — morphs */}
+ 378 |             <div id={panelId} role="tabpanel" aria-labelledby={tabId(stage)} className="relative min-h-0 min-w-0 overflow-hidden">
+ 379 |               <AnimatePresence mode="wait">
+ 380 |                 <m.div key={current.id} initial={{ opacity: 0, y: 10, scale: 0.99 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -10, scale: 0.99 }} transition={{ duration: 0.34, ease: EASE }} className="h-full w-full">
+     `----
+
+Caused by:
+    Syntax Error @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/next-devtools/userspace/pages/pages-dev-overlay-setup.js:76
+[ 1400408ms] [LOG] {file: Object} @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/next-devtools/index.js:1630
+[ 1402037ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/pages/hot-reloader-pages.js:206
+[ 1402062ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/3e6487e291de7157.webpack.hot-update.json:0
+[ 1402062ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/pages/hot-reloader-pages.js:347
+[ 1404819ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25630

@@ -1,14 +1,51 @@
 /* ───────────────────────────────────────────────────────────────────────────
- * HERO (§01) motion + utilities. Token colours only — no hex.
- * All entrance/on-view animations play ONCE on mount (the hero is above the fold),
- * so no JS/observer is needed. The ambient connector dash is the site's ONLY infinite
- * animation. Under prefers-reduced-motion everything shows its FINAL state immediately.
+ * HERO (§01) motion + utilities. Token colours only — no hex, no box-shadow.
+ * The hero is above the fold, so its ONE orchestration plays once on mount (no JS,
+ * no observer). Then NOTHING moves — no loop, no pulse, no drift. Under
+ * prefers-reduced-motion the final state renders instantly: the idea rests on
+ * Support, every node is lit, every word is --ink, the copper underline is drawn.
+ *
+ * The passage is a METAPHOR, not a progress bar: an --ultramarine "idea" travels
+ * the rail and lights each node/word as it passes; it carries no percentage.
+ *
+ * Timeline (delays inline or via --i in hero.tsx):
+ *   eligibility fade 0 · H1 line 1 clip-rise 80 · line 2 180 · subhead 420 · CTAs 520
+ *   passage rail draw + labels/words fade 640(+40·i) · idea travels 1000→2600
+ *   (nodes/words light at 1000+320·i) · copper underline draws 2400.
  * ───────────────────────────────────────────────────────────────────────── */
 
-/* Orchestrated entrance: eyebrow → H1 → subhead → CTAs → metadata (60ms stagger via
-   inline animation-delay). `both` holds the from-state through the delay so each element
-   is hidden until its turn, then rises. */
-@keyframes hero-rise {
+/* ── Zone 1 entrance ─────────────────────────────────────────────────────── */
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-fade {
+  animation: hero-fade 300ms var(--ease-manifest) both;
+}
+
+/* H1 lines rise out of a clip mask (the parent is overflow-hidden). */
+@keyframes hero-line {
+  from {
+    transform: translateY(100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero-line {
+  animation: hero-line 700ms var(--ease-manifest) both;
+}
+
+/* Subhead + CTAs fade up. */
+@keyframes hero-up {
   from {
     opacity: 0;
     transform: translateY(12px);
@@ -20,13 +57,68 @@
   }
 }
 
-.hero-rise {
-  animation: hero-rise 500ms var(--ease-manifest) both;
+.hero-up {
+  animation: hero-up 500ms var(--ease-manifest) both;
 }
 
-/* Panel B scope fills — grow left→right (scaleX, origin left). Segment length is the
-   inline width; scaleX animates it in. Staggered 80ms via inline animation-delay. */
-@keyframes hero-fill {
+/* ── Zone 2 · The Passage ─────────────────────────────────────────────────── */
+
+/* Names, ticks: fade in, staggered 40ms by --i. */
+@keyframes p-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.p-item {
+  animation: p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both;
+}
+
+/* Nodes: fade in, then LIGHT UP (fill --ultramarine, border → --ink) as the idea passes. */
+@keyframes p-node-light {
+  from {
+    background-color: var(--paper-raised);
+    border-color: var(--mist);
+  }
+
+  to {
+    background-color: var(--ultramarine);
+    border-color: var(--ink);
+  }
+}
+
+.p-node {
+  animation:
+    p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both,
+    p-node-light 300ms var(--ease-manifest) calc(1000ms + var(--i, 0) * 320ms) both;
+}
+
+/* Artifact words: base --slate, fade in, then brighten to --ink as the idea passes. */
+@keyframes p-word-light {
+  from {
+    color: var(--slate);
+  }
+
+  to {
+    color: var(--ink);
+  }
+}
+
+.p-word {
+  color: var(--slate);
+  animation:
+    p-fade 500ms var(--ease-manifest) calc(640ms + var(--i, 0) * 40ms) both,
+    p-word-light 300ms var(--ease-manifest) calc(1000ms + var(--i, 0) * 320ms) both;
+}
+
+/* Rails draw once (scale from the start edge). */
+@keyframes p-draw-x {
   from {
     transform: scaleX(0);
   }
@@ -36,65 +128,124 @@
   }
 }
 
-.hero-fill {
-  transform-origin: left;
-  animation: hero-fill 700ms var(--ease-manifest) both;
-}
-
-/* Connectors draw themselves in (dashoffset → 0). Dasharray 300 ≥ each path length. */
-@keyframes hero-draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-.hero-draw {
-  stroke-dasharray: 300;
-  stroke-dashoffset: 300;
-  animation: hero-draw 900ms var(--ease-manifest) 250ms both;
-}
-
-/* The ONLY looping animation on the site: a 24px copper dash travelling A→C, 8s. */
-@keyframes hero-travel {
+@keyframes p-draw-y {
   from {
-    stroke-dashoffset: 0;
+    transform: scaleY(0);
   }
 
   to {
-    stroke-dashoffset: -324;
+    transform: scaleY(1);
   }
 }
 
-.hero-travel {
-  stroke-dasharray: 24 300;
-  animation: hero-travel 8s linear 1200ms infinite;
+.p-rail-h {
+  transform-origin: left;
+  animation: p-draw-x 600ms var(--ease-manifest) 640ms both;
 }
 
-/* Mobile metadata strip: scrollable, no visible scrollbar (still keyboard-reachable). */
-.no-scrollbar {
-  scrollbar-width: none;
+.p-rail-v {
+  transform-origin: top;
+  animation: p-draw-y 600ms var(--ease-manifest) 640ms both;
 }
 
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+/* The copper underline draws as the idea lands, then stops. */
+.p-underline-h {
+  transform-origin: left;
+  animation: p-draw-x 400ms var(--ease-manifest) 2400ms both;
+}
+
+.p-underline-v {
+  transform-origin: top;
+  animation: p-draw-y 400ms var(--ease-manifest) 2400ms both;
+}
+
+/* The travelling idea — a square in transit from the first node to the last. It rests on Support. */
+@keyframes p-travel-h {
+  0% {
+    left: 8.333%;
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  100% {
+    left: 91.667%;
+    opacity: 1;
+  }
+}
+
+@keyframes p-travel-v {
+  0% {
+    top: 8.333%;
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  100% {
+    top: 91.667%;
+    opacity: 1;
+  }
+}
+
+.p-square-h {
+  animation: p-travel-h 1600ms var(--ease-manifest) 1000ms both;
+}
+
+.p-square-v {
+  animation: p-travel-v 1600ms var(--ease-manifest) 1000ms both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-rise,
-  .hero-fill,
-  .hero-draw {
+  .hero-fade,
+  .hero-line,
+  .hero-up,
+  .p-item,
+  .p-node,
+  .p-word,
+  .p-rail-h,
+  .p-rail-v,
+  .p-underline-h,
+  .p-underline-v,
+  .p-square-h,
+  .p-square-v {
     animation: none;
   }
 
-  .hero-fill {
+  .hero-line,
+  .hero-up,
+  .p-item,
+  .p-rail-h,
+  .p-rail-v,
+  .p-underline-h,
+  .p-underline-v {
+    opacity: 1;
     transform: none;
   }
 
-  .hero-draw {
-    stroke-dashoffset: 0;
+  /* Final state: the passage complete. */
+  .p-node {
+    opacity: 1;
+    background-color: var(--ultramarine);
+    border-color: var(--ink);
   }
 
-  .hero-travel {
-    display: none;
+  .p-word {
+    opacity: 1;
+    color: var(--ink);
+  }
+
+  .p-square-h {
+    left: 91.667%;
+    opacity: 1;
+  }
+
+  .p-square-v {
+    top: 91.667%;
+    opacity: 1;
   }
 }

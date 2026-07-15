@@ -56,6 +56,15 @@ fill, never as a button.
 except a single 1px inner highlight on inverted-section cards. Exactly one inverted (`--ink`)
 section on the homepage: the Featured Showcase.
 
+> **Sanctioned exception — §04 "The Builder OS" (`app/_home/builder-os.tsx`).** This one section is
+> the platform showpiece and is explicitly permitted to add subtle *depth* the rules above otherwise
+> forbid: a faint background grid, a soft on-brand mesh (ultramarine/copper radial washes), fine
+> noise, glass panels (`backdrop-filter`), and a light mouse parallax. Constraints still hold: colour
+> stays on-brand (ultramarine is the only data/active fill, copper hairline-only), motion stays
+> purposeful and `prefers-reduced-motion`-safe, and this remains the light language — §06 keeps its
+> status as the only `--ink` inverted section. Do not port these effects to any other section, and do
+> not "correct" §04 back to flat — the exception is deliberate.
+
 ## Type
 
 - **Display:** Instrument Serif — 400 only. Used at ≥40px. Tight leading (0.98–1.05). Never for UI.

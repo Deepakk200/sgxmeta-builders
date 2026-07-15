@@ -1,0 +1,315 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "SGXMeta Builder Program" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e6]:
+        - navigation "Primary" [ref=f1e7]:
+          - link "Program" [ref=f1e8] [cursor=pointer]:
+            - /url: /program
+          - link "FAQ" [ref=f1e9] [cursor=pointer]:
+            - /url: /faq
+        - link "Apply" [ref=f1e10] [cursor=pointer]:
+          - /url: /apply
+  - main [ref=f1e11]:
+    - region [ref=f1e12]:
+      - generic [ref=f1e13]:
+        - navigation "Breadcrumb" [ref=f1e14]:
+          - list [ref=f1e15]:
+            - listitem [ref=f1e16]:
+              - link "Sagnex" [ref=f1e17] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f1e18]:
+              - generic [ref=f1e19]: /
+              - generic [ref=f1e20]: Program
+        - generic [ref=f1e21]:
+          - paragraph [ref=f1e23]: The program
+          - heading "How the Builder Program works." [level=1] [ref=f1e25]
+          - paragraph [ref=f1e26]: Everything that happens between an idea and a shipped product — the decision, the plan, the build, and the support after. No summary. This is the whole of it.
+        - generic [ref=f1e27]:
+          - generic [ref=f1e28]:
+            - text: Application
+            - generic [ref=f1e29]: →
+          - generic [ref=f1e30]:
+            - text: Review
+            - generic [ref=f1e31]: →
+          - generic [ref=f1e32]:
+            - text: Strategy
+            - generic [ref=f1e33]: →
+          - generic [ref=f1e34]:
+            - text: Build
+            - generic [ref=f1e35]: →
+          - generic [ref=f1e36]:
+            - text: Launch
+            - generic [ref=f1e37]: →
+          - generic [ref=f1e38]: Support
+    - region [ref=f1e41]:
+      - generic [ref=f1e42]:
+        - paragraph [ref=f1e43]: Eligibility
+        - heading "Who the program is for." [level=2] [ref=f1e45]
+        - generic [ref=f1e46]:
+          - generic [ref=f1e47]:
+            - term [ref=f1e48]: Existing Sagnex users
+            - definition [ref=f1e49]: You can apply directly. Your account is your entry.
+          - generic [ref=f1e50]:
+            - term [ref=f1e51]: Referred applicants
+            - definition [ref=f1e52]: A referral from a Sagnex user is your entry. Bring their name.
+          - generic [ref=f1e53]:
+            - term [ref=f1e54]: Everyone else
+            - definition [ref=f1e55]: The program is referral-gated. Find a Sagnex user who will refer you, then apply — this is the honest filter, not a formality.
+    - region [ref=f1e58]:
+      - generic [ref=f1e60]:
+        - generic [ref=f1e61]:
+          - paragraph [ref=f1e62]: Referrals
+          - heading "A referral is someone putting their name next to your idea." [level=2] [ref=f1e64]
+          - paragraph [ref=f1e65]: The program is open to Sagnex users and the people they vouch for. A referral is not a formality — it is a signal, and it is what keeps the review honest and the cohort small.
+        - list [ref=f1e67]:
+          - listitem [ref=f1e68]:
+            - text: Get referred
+            - generic [ref=f1e69]: →
+          - listitem [ref=f1e70]:
+            - text: Submit
+            - generic [ref=f1e71]: →
+          - listitem [ref=f1e72]: Reviewed
+    - region [ref=f1e75]:
+      - generic [ref=f1e76]:
+        - paragraph [ref=f1e77]: The six stages
+        - heading "What each stage produces." [level=2] [ref=f1e79]
+        - generic [ref=f1e80]:
+          - article [ref=f1e82]:
+            - generic [ref=f1e83]:
+              - generic [ref=f1e84]:
+                - generic [ref=f1e85]: "01"
+                - generic [ref=f1e86]: Idea
+              - paragraph [ref=f1e87]: A problem statement we can act on.
+              - generic [ref=f1e88]:
+                - paragraph [ref=f1e89]: You submit the problem, not a spec. A few sentences about what you want built and who it is for is enough to start.
+                - paragraph [ref=f1e90]: We read every submission. If it fits the program it moves to review; if it does not, we tell you plainly.
+              - list [ref=f1e91]:
+                - listitem [ref=f1e92]: Confirmation your idea was received
+                - listitem [ref=f1e94]: An early read on fit
+                - listitem [ref=f1e96]: A single point of contact
+            - generic [ref=f1e98]:
+              - generic [ref=f1e99]:
+                - term [ref=f1e100]: Typical duration
+                - definition [ref=f1e101]: Minutes to submit
+              - generic [ref=f1e102]:
+                - term [ref=f1e103]: Who's involved
+                - definition [ref=f1e104]: You
+              - generic [ref=f1e105]:
+                - term [ref=f1e106]: What we need from you
+                - definition [ref=f1e107]: A short description and a referral or account
+          - article [ref=f1e109]:
+            - generic [ref=f1e110]:
+              - generic [ref=f1e111]:
+                - generic [ref=f1e112]: "02"
+                - generic [ref=f1e113]: Review
+              - paragraph [ref=f1e114]: A yes, a no, or a reshaped scope.
+              - generic [ref=f1e115]:
+                - paragraph [ref=f1e116]: We assess feasibility, scope, and fit against what the program can build well.
+                - paragraph [ref=f1e117]: "The answer is honest: a yes, a no, or a smaller version of the idea that is more likely to ship."
+              - list [ref=f1e118]:
+                - listitem [ref=f1e119]: A clear decision
+                - listitem [ref=f1e121]: The reasoning behind it
+                - listitem [ref=f1e123]: A reshaped scope where useful
+            - generic [ref=f1e125]:
+              - generic [ref=f1e126]:
+                - term [ref=f1e127]: Typical duration
+                - definition [ref=f1e128]: Five working days
+              - generic [ref=f1e129]:
+                - term [ref=f1e130]: Who's involved
+                - definition [ref=f1e131]: A reviewer and a technical lead
+              - generic [ref=f1e132]:
+                - term [ref=f1e133]: What we need from you
+                - definition [ref=f1e134]: Your submission — nothing more yet
+          - article [ref=f1e136]:
+            - generic [ref=f1e137]:
+              - generic [ref=f1e138]:
+                - generic [ref=f1e139]: "03"
+                - generic [ref=f1e140]: Strategy
+              - paragraph [ref=f1e141]: An architecture, a timeline, and a number.
+              - generic [ref=f1e142]:
+                - paragraph [ref=f1e143]: "Before anything is built, we write down how it will be built: the architecture, the stack, the sequence, and the cost."
+                - paragraph [ref=f1e144]: You approve the plan before work begins. There are no surprises later.
+              - list [ref=f1e145]:
+                - listitem [ref=f1e146]: A written architecture
+                - listitem [ref=f1e148]: A delivery timeline
+                - listitem [ref=f1e150]: A fixed, agreed cost
+            - generic [ref=f1e152]:
+              - generic [ref=f1e153]:
+                - term [ref=f1e154]: Typical duration
+                - definition [ref=f1e155]: About a week
+              - generic [ref=f1e156]:
+                - term [ref=f1e157]: Who's involved
+                - definition [ref=f1e158]: A technical lead and you
+              - generic [ref=f1e159]:
+                - term [ref=f1e160]: What we need from you
+                - definition [ref=f1e161]: Time to review and agree the plan
+          - article [ref=f1e163]:
+            - generic [ref=f1e164]:
+              - generic [ref=f1e165]:
+                - generic [ref=f1e166]: "04"
+                - generic [ref=f1e167]: Build
+              - paragraph [ref=f1e168]: Working software, reviewable weekly.
+              - generic [ref=f1e169]:
+                - paragraph [ref=f1e170]: A dedicated team ships in increments you can see and use — not a black box that opens at the end.
+                - paragraph [ref=f1e171]: You review progress weekly and steer the work as it takes shape.
+              - list [ref=f1e172]:
+                - listitem [ref=f1e173]: Reviewable increments
+                - listitem [ref=f1e175]: Weekly check-ins
+                - listitem [ref=f1e177]: Working software throughout
+            - generic [ref=f1e179]:
+              - generic [ref=f1e180]:
+                - term [ref=f1e181]: Typical duration
+                - definition [ref=f1e182]: Weeks, in increments
+              - generic [ref=f1e183]:
+                - term [ref=f1e184]: Who's involved
+                - definition [ref=f1e185]: A dedicated build team
+              - generic [ref=f1e186]:
+                - term [ref=f1e187]: What we need from you
+                - definition [ref=f1e188]: Weekly review and timely decisions
+          - article [ref=f1e190]:
+            - generic [ref=f1e191]:
+              - generic [ref=f1e192]:
+                - generic [ref=f1e193]: "05"
+                - generic [ref=f1e194]: Launch
+              - paragraph [ref=f1e195]: A production deployment and a handover.
+              - generic [ref=f1e196]:
+                - paragraph [ref=f1e197]: We deploy to production, migrate what needs migrating, and hand over the running system.
+                - paragraph [ref=f1e198]: Everything is documented, so the software is yours to run, extend, or hand to another team.
+              - list [ref=f1e199]:
+                - listitem [ref=f1e200]: A production deployment
+                - listitem [ref=f1e202]: A documented handover
+                - listitem [ref=f1e204]: Access and ownership
+            - generic [ref=f1e206]:
+              - generic [ref=f1e207]:
+                - term [ref=f1e208]: Typical duration
+                - definition [ref=f1e209]: A defined window
+              - generic [ref=f1e210]:
+                - term [ref=f1e211]: Who's involved
+                - definition [ref=f1e212]: The build team and you
+              - generic [ref=f1e213]:
+                - term [ref=f1e214]: What we need from you
+                - definition [ref=f1e215]: Sign-off and launch coordination
+          - article [ref=f1e217]:
+            - generic [ref=f1e218]:
+              - generic [ref=f1e219]:
+                - generic [ref=f1e220]: "06"
+                - generic [ref=f1e221]: Support
+              - paragraph [ref=f1e222]: A team that stays after the launch.
+              - generic [ref=f1e223]:
+                - paragraph [ref=f1e224]: The program does not end at launch. Support continues as the last stage of the journey, not an add-on sold separately.
+                - paragraph [ref=f1e225]: You have a team that already knows the system when something needs attention.
+              - list [ref=f1e226]:
+                - listitem [ref=f1e227]: Continued support
+                - listitem [ref=f1e229]: A team that knows your build
+                - listitem [ref=f1e231]: A path for what comes next
+            - generic [ref=f1e233]:
+              - generic [ref=f1e234]:
+                - term [ref=f1e235]: Typical duration
+                - definition [ref=f1e236]: Ongoing
+              - generic [ref=f1e237]:
+                - term [ref=f1e238]: Who's involved
+                - definition [ref=f1e239]: Your support contact
+              - generic [ref=f1e240]:
+                - term [ref=f1e241]: What we need from you
+                - definition [ref=f1e242]: To tell us when something needs attention
+    - region [ref=f1e245]:
+      - generic [ref=f1e246]:
+        - paragraph [ref=f1e247]: What we build
+        - heading "Six categories of work." [level=2] [ref=f1e249]
+        - list [ref=f1e250]:
+          - listitem [ref=f1e251]:
+            - link "AI products Models put to work inside a product." [ref=f1e252] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e253]: AI products
+              - generic [ref=f1e254]: Models put to work inside a product.
+          - listitem [ref=f1e255]:
+            - link "Applications The tool a team opens every morning." [ref=f1e256] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e257]: Applications
+              - generic [ref=f1e258]: The tool a team opens every morning.
+          - listitem [ref=f1e259]:
+            - link "Websites The public face, owned outright." [ref=f1e260] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e261]: Websites
+              - generic [ref=f1e262]: The public face, owned outright.
+          - listitem [ref=f1e263]:
+            - link "Automation The manual steps between systems, removed." [ref=f1e264] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e265]: Automation
+              - generic [ref=f1e266]: The manual steps between systems, removed.
+          - listitem [ref=f1e267]:
+            - link "Enterprise software Internal systems that hold up under load." [ref=f1e268] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e269]: Enterprise software
+              - generic [ref=f1e270]: Internal systems that hold up under load.
+          - listitem [ref=f1e271]:
+            - link "Dashboards The number the business runs on." [ref=f1e272] [cursor=pointer]:
+              - /url: /#build
+              - generic [ref=f1e273]: Dashboards
+              - generic [ref=f1e274]: The number the business runs on.
+    - region [ref=f1e275]:
+      - generic [ref=f1e277]:
+        - paragraph [ref=f1e278]: Ready when you are.
+        - link "Apply to build" [ref=f1e279] [cursor=pointer]:
+          - /url: /apply
+  - contentinfo [ref=f1e280]:
+    - generic [ref=f1e281]:
+      - generic [ref=f1e282]:
+        - paragraph [ref=f1e283]: Have an idea? Bring it.
+        - link "Apply to build" [ref=f1e284] [cursor=pointer]:
+          - /url: /apply
+      - generic [ref=f1e285]:
+        - navigation "Program" [ref=f1e286]:
+          - paragraph [ref=f1e287]: Program
+          - list [ref=f1e288]:
+            - listitem [ref=f1e289]:
+              - link "Overview" [ref=f1e290] [cursor=pointer]:
+                - /url: /program
+            - listitem [ref=f1e291]:
+              - link "What we build" [ref=f1e292] [cursor=pointer]:
+                - /url: /#build
+            - listitem [ref=f1e293]:
+              - link "Builder journey" [ref=f1e294] [cursor=pointer]:
+                - /url: /#journey
+            - listitem [ref=f1e295]:
+              - link "Who can apply" [ref=f1e296] [cursor=pointer]:
+                - /url: /#who
+        - navigation "Apply" [ref=f1e297]:
+          - paragraph [ref=f1e298]: Apply
+          - list [ref=f1e299]:
+            - listitem [ref=f1e300]:
+              - link "Start application" [ref=f1e301] [cursor=pointer]:
+                - /url: /apply
+            - listitem [ref=f1e302]:
+              - link "Eligibility" [ref=f1e303] [cursor=pointer]:
+                - /url: /program#eligibility
+            - listitem [ref=f1e304]:
+              - link "Referrals" [ref=f1e305] [cursor=pointer]:
+                - /url: /program#referrals
+        - navigation "Resources" [ref=f1e306]:
+          - paragraph [ref=f1e307]: Resources
+          - list [ref=f1e308]:
+            - listitem [ref=f1e309]:
+              - link "FAQ" [ref=f1e310] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=f1e311]: Support
+            - listitem [ref=f1e312]: Status
+        - navigation "Legal" [ref=f1e313]:
+          - paragraph [ref=f1e314]: Legal
+          - list [ref=f1e315]:
+            - listitem [ref=f1e316]:
+              - link "Privacy" [ref=f1e317] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e318]:
+              - link "Terms" [ref=f1e319] [cursor=pointer]:
+                - /url: /terms
+      - generic [ref=f1e320]:
+        - generic [ref=f1e321]:
+          - generic [ref=f1e322]: Sagnex
+          - generic [ref=f1e323]: SGXMeta
+        - paragraph [ref=f1e324]: © 2026 Sagnex. All rights reserved.
+        - paragraph [ref=f1e325]: Builder Program · Open

@@ -109,121 +109,35 @@
   }
 }
 
-/* §04 — miniature artifact animations, triggered when the bento enters view (.reveal-in). Base
-   hidden states are gated on .reveal-armed, so artifacts are fully visible without JS / for
-   crawlers. Line/chip delays come from inline animation-delay. */
-@keyframes art-grow-x {
-  from {
-    transform: scaleX(0);
-  }
-
-  to {
-    transform: scaleX(1);
-  }
+/* §04 — Builder OS depth (app/_home/builder-os.tsx). The ONE section where the Constitution's depth
+   rules are relaxed (recorded in CLAUDE.md): a faint grid, a soft on-brand mesh, and fine noise sit
+   behind a glass application window. All STATIC — the only motion is a pinned-path, motion-allowed JS
+   mouse parallax (CSS vars on the sticky root), so reduced-motion users get a calm, still scene. */
+.os-glass {
+  background: color-mix(in srgb, var(--paper-raised) 88%, transparent);
+  backdrop-filter: blur(14px) saturate(1.08);
 }
 
-@keyframes art-grow-y {
-  from {
-    transform: scaleY(0);
-  }
-
-  to {
-    transform: scaleY(1);
-  }
+.os-grid {
+  background-image:
+    linear-gradient(to right, var(--mist) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--mist) 1px, transparent 1px);
+  background-size: 46px 46px;
+  opacity: 0.55;
+  mask-image: radial-gradient(115% 90% at 50% 38%, var(--ink) 26%, transparent 76%);
 }
 
-@keyframes art-rise {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
+.os-mesh {
+  background-image:
+    radial-gradient(55% 55% at 16% 20%, color-mix(in srgb, var(--ultramarine) 18%, transparent), transparent 70%),
+    radial-gradient(48% 50% at 86% 26%, color-mix(in srgb, var(--copper) 14%, transparent), transparent 72%),
+    radial-gradient(60% 60% at 72% 92%, color-mix(in srgb, var(--ultramarine) 12%, transparent), transparent 74%);
 }
 
-@keyframes art-travel {
-  from {
-    left: 0;
-  }
-
-  to {
-    left: calc(100% - 6px);
-  }
-}
-
-.art-think {
-  transform-origin: left;
-}
-
-.reveal-armed .art-think {
-  transform: scaleX(0);
-}
-
-.reveal-in .art-think {
-  animation: art-grow-x 500ms var(--ease-manifest) 200ms forwards;
-}
-
-.reveal-armed .art-line {
-  opacity: 0;
-}
-
-.reveal-in .art-line {
-  animation: art-rise 400ms var(--ease-manifest) both;
-}
-
-.reveal-armed .art-chip {
-  opacity: 0;
-}
-
-.reveal-in .art-chip {
-  animation: art-rise 400ms var(--ease-manifest) 750ms forwards;
-}
-
-.art-bar {
-  transform-origin: bottom;
-}
-
-.reveal-armed .art-bar {
-  transform: scaleY(0);
-}
-
-.reveal-in .art-bar {
-  animation: art-grow-y 400ms var(--ease-manifest) both;
-}
-
-.art-dot {
-  left: 0;
-}
-
-.reveal-in .art-dot {
-  animation: art-travel 1200ms var(--ease-manifest) 300ms forwards;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .art-think,
-  .art-line,
-  .art-chip,
-  .art-bar,
-  .art-dot {
-    animation: none;
-  }
-
-  .reveal-armed .art-think,
-  .reveal-armed .art-bar {
-    transform: none;
-  }
-
-  .reveal-armed .art-line,
-  .reveal-armed .art-chip {
-    opacity: 1;
-  }
-
-  .art-dot {
-    left: calc(100% - 6px);
-  }
+.os-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  mix-blend-mode: multiply;
 }
 
 /* FAQ deep-link flash — the targeted item flashes --ultramarine-veil and fades out once (1.2s). */

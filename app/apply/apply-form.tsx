@@ -1,5 +1,5 @@
 'use client';
-import { useState, type FormEvent } from 'react';
+import { useState, useEffect, type FormEvent } from 'react';
 import { m, AnimatePresence, MotionConfig, MotionProvider } from '@/components/motion/lazy';
 import { Input, Segmented, Textarea, SubmitButton } from '@/components/ui/form';
 import {
@@ -31,6 +31,20 @@ export function ApplyForm() {
   const [status, setStatus] = useState<'idle' | 'submitting' | 'done'>('idle');
   const [submitError, setSubmitError] = useState('');
   const [refId, setRefId] = useState('');
+
+  // Warm start from the §07 workspace handoff (/apply?idea=&type=). One-time; both values are
+  // validated here and again server-side, so a hand-crafted query can't inject an invalid state.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const idea = q.get('idea');
+    const type = q.get('type');
+    if (!idea && !type) return;
+    setValues((prev) => ({
+      ...prev,
+      describe: idea ? idea.slice(0, 1000) : prev.describe,
+      buildType: type && (BUILD_TYPES as readonly string[]).includes(type) ? type : prev.buildType,
+    }));
+  }, []);
 
   const live = validate(values);
   const show = (k: Field) => (attempted || touched.has(k) ? errors[k] : undefined);

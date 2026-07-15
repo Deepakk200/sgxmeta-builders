@@ -1,0 +1,45 @@
+[    1042ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[    4093ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25630
+[    4232ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <InnerScrollAndFocusHandler segmentPath={[...]} focusAndScrollRef={{apply:false, ...}}>
+      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+        <LoadingBoundary loading={null}>
+          <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+            <RedirectBoundary>
+              <RedirectErrorBoundary router={{...}}>
+                <InnerLayoutRouter url={"/program..."} tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>
+                  <SegmentViewNode type="page" pagePath="program/pa...">
+                    <SegmentTrieNode>
+                    <ProgramPage>
+                      <main id="main">
+                        <Section>
+                          <section aria-labelledby="program-title" className={"py-24 md..."}>
+                            <Container>
+                              <div className={"mx-auto ..."}>
+                                <Breadcrumbs>
+                                  <nav aria-label="Breadcrumb" className="mb-10">
+                                    <ol>
+                                    <script
+                                      type="application/ld+json"
++                                     nonce="hRfx8/xWRus4Cjxh7Ul/sA=="
+-                                     nonce=""
+                                      dangerouslySetInnerHTML={{__html:"{\"@contex..."}}
+                                    >
+                                ...
+                        ...
+                  ...
+                ...
+      ...
+ @ webpack-internal:///(app-pages-browser)/./node_modules/.pnpm/next@15.5.20_@babel+core@7.29.7_@opentelemetry+api@1.9.1_react-dom@19.2.7_react@19.2.7__react@19.2.7/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:56
