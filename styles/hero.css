@@ -287,6 +287,21 @@
   }
 }
 
+/* Stacked layouts (≤1023px): the "Who Can Apply?" band is much taller (items wrap), so its
+   50/50 straddle needs a deeper dark tail — sized to the larger pull set in stats.tsx
+   (9rem pull on sm, 12rem on phones) plus ~3rem breathing room above the band. */
+@media (max-width: 1023px) {
+  .hero-dark .hero-inner {
+    padding-bottom: 12rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .hero-dark .hero-inner {
+    padding-bottom: 15rem;
+  }
+}
+
 /* ── Visual canvas (right column) ─────────────────────────────────────────── */
 /* Fixed 640×600 coordinate space. Every child is position:absolute with hardcoded px
    relative to THIS box — no %, vw, or viewport units inside it, ever. The whole canvas
