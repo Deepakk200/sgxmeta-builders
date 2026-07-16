@@ -1,0 +1,629 @@
+- generic [active] [ref=f18e1]:
+  - link "Skip to content" [ref=f18e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f18e3]:
+    - generic [ref=f18e4]:
+      - link "SGXMeta Builder Program" [ref=f18e5] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f18e6]:
+        - navigation "Primary" [ref=f18e7]:
+          - link "Program" [ref=f18e8] [cursor=pointer]:
+            - /url: /program
+          - link "FAQ" [ref=f18e9] [cursor=pointer]:
+            - /url: /faq
+        - link "Apply" [ref=f18e10] [cursor=pointer]:
+          - /url: /apply
+  - main [ref=f18e11]:
+    - region [ref=f18e12]:
+      - generic [ref=f18e13]:
+        - generic [ref=f18e14]:
+          - generic [ref=f18e15]:
+            - generic [ref=f18e16]: Sagenex Builder Program
+            - heading "We build. You grow. Together." [level=1] [ref=f18e20]:
+              - generic [ref=f18e21]: We build.
+              - generic [ref=f18e22]: You grow.
+              - generic [ref=f18e23]: Together.
+            - paragraph [ref=f18e24]: The Sagenex Builder Program pairs your idea with an in-house engineering team — we design, build, and ship the product, then stay on to help the business grow.
+            - generic [ref=f18e25]:
+              - generic [ref=f18e30]:
+                - generic [ref=f18e31]: Custom Tech Solutions
+                - generic [ref=f18e32]: Web, mobile & AI — designed and built in-house.
+              - generic [ref=f18e40]:
+                - generic [ref=f18e41]: Technical Support
+                - generic [ref=f18e42]: Reliable, scalable, and there long after launch.
+            - generic [ref=f18e43]:
+              - link "Apply to build" [ref=f18e44] [cursor=pointer]:
+                - /url: /apply
+              - link [ref=f18e47] [cursor=pointer]:
+                - /url: /program
+            - paragraph [ref=f18e51]: Open to Sagenex users and anyone they refer
+          - generic [ref=f18e53]:
+            - generic [ref=f18e55]:
+              - generic [ref=f18e61]:
+                - generic [ref=f18e62]: builder.js
+                - generic [ref=f18e63]: routes.js
+                - generic [ref=f18e64]: App.tsx
+              - generic [ref=f18e65]:
+                - generic [ref=f18e66]:
+                  - generic [ref=f18e67]: "1"
+                  - code [ref=f18e68]: // builder.js — your idea, in production
+                - generic [ref=f18e69]:
+                  - generic [ref=f18e70]: "2"
+                  - code [ref=f18e71]: "export async function build(idea) {"
+                - generic [ref=f18e72]:
+                  - generic [ref=f18e73]: "3"
+                  - code [ref=f18e74]: "const team = assemble({"
+                - generic [ref=f18e75]:
+                  - generic [ref=f18e76]: "4"
+                  - code [ref=f18e77]: "engineers: 15,"
+                - generic [ref=f18e78]:
+                  - generic [ref=f18e79]: "5"
+                  - code [ref=f18e80]: "stack: ['web', 'mobile', 'ai'],"
+                - generic [ref=f18e81]:
+                  - generic [ref=f18e82]: "6"
+                  - code [ref=f18e83]: "support: 'ongoing',"
+                - generic [ref=f18e84]:
+                  - generic [ref=f18e85]: "7"
+                  - code [ref=f18e86]: "})"
+                - generic [ref=f18e87]: "8"
+                - generic [ref=f18e89]:
+                  - generic [ref=f18e90]: "9"
+                  - code [ref=f18e91]: const product = await team.ship(idea)
+                - generic [ref=f18e92]:
+                  - generic [ref=f18e93]: "10"
+                  - code [ref=f18e94]: return product.launch()
+                - generic [ref=f18e95]:
+                  - generic [ref=f18e96]: "11"
+                  - code [ref=f18e97]: "}"
+            - generic [ref=f18e99]:
+              - paragraph [ref=f18e100]: Your Vision, Our Technology.
+              - list [ref=f18e101]:
+                - listitem [ref=f18e102]:
+                  - generic [ref=f18e106]: End-to-end Development
+                - listitem [ref=f18e107]:
+                  - generic [ref=f18e111]: Scalable Architecture
+                - listitem [ref=f18e112]:
+                  - generic [ref=f18e116]: Agile & Transparent Process
+                - listitem [ref=f18e117]:
+                  - generic [ref=f18e121]: Ongoing Support
+            - generic [ref=f18e124]:
+              - generic [ref=f18e125]: 9:41
+              - paragraph [ref=f18e133]: Dashboard
+              - generic [ref=f18e135]:
+                - generic [ref=f18e136]:
+                  - paragraph [ref=f18e137]: Revenue
+                  - generic [ref=f18e138]: ▲ 18%
+                - paragraph [ref=f18e139]: $12,45,800
+              - paragraph [ref=f18e142]: Recent activity
+              - generic [ref=f18e143]:
+                - generic [ref=f18e144]:
+                  - generic [ref=f18e146]:
+                    - generic [ref=f18e147]: "Order #3548"
+                    - generic [ref=f18e148]: Completed
+                  - generic [ref=f18e149]: 2m ago
+                - generic [ref=f18e150]:
+                  - generic [ref=f18e152]:
+                    - generic [ref=f18e153]: "Order #3547"
+                    - generic [ref=f18e154]: Shipping
+                  - generic [ref=f18e155]: 10m ago
+                - generic [ref=f18e156]:
+                  - generic [ref=f18e158]:
+                    - generic [ref=f18e159]: "Order #3546"
+                    - generic [ref=f18e160]: Pending
+                  - generic [ref=f18e161]: 1h ago
+            - generic [ref=f18e169]:
+              - paragraph [ref=f18e170]: Powered by
+              - paragraph [ref=f18e171]: Sagenex Engineering Team
+              - generic [ref=f18e172]:
+                - generic [ref=f18e173]:
+                  - generic [ref=f18e174]: AR
+                  - generic [ref=f18e175]: MT
+                  - generic [ref=f18e176]: JO
+                  - generic [ref=f18e177]: LD
+                  - generic [ref=f18e178]: KP
+                  - generic [ref=f18e179]: 15+
+                - generic [ref=f18e180]: Experts On Board
+        - generic [ref=f18e181]:
+          - generic [ref=f18e187]:
+            - generic [ref=f18e188]: 50+
+            - generic [ref=f18e189]: Projects delivered
+          - generic [ref=f18e194]:
+            - generic [ref=f18e195]: 30+
+            - generic [ref=f18e196]: Businesses served
+          - generic [ref=f18e202]:
+            - generic [ref=f18e203]: 15+
+            - generic [ref=f18e204]: In-house engineers
+          - generic [ref=f18e212]:
+            - generic [ref=f18e213]: 24/7
+            - generic [ref=f18e214]: Support availability
+    - region [ref=f18e216]:
+      - generic [ref=f18e217]:
+        - generic [ref=f18e218]: The Builder Program bridges the gap between an idea and the team that builds it.
+        - generic [ref=f18e219]:
+          - paragraph [ref=f18e221]: Why this exists
+          - heading "Most ideas die in the gap between knowing what to build and having someone to build it." [level=2] [ref=f18e224]
+          - generic [ref=f18e236]:
+            - generic [ref=f18e237]: The idea
+            - generic [ref=f18e238]: Sagnex
+            - generic [ref=f18e239]: Someone to build it
+          - generic [ref=f18e240]:
+            - paragraph [ref=f18e241]: The gap is rarely a shortage of ambition. It is a shortage of capacity — the teams, the architecture, the timelines, and the true cost of turning an idea into something real.
+            - paragraph [ref=f18e242]: The Builder Program closes that gap. Sagnex takes the idea through review, strategy, build, and launch — and stays on after it ships. It is open to existing Sagnex users and anyone they refer.
+          - list [ref=f18e243]:
+            - listitem [ref=f18e244]: Reviewed in days
+            - listitem [ref=f18e245]: Scoped before built
+            - listitem [ref=f18e246]: Supported after launch
+    - region [ref=f18e248]:
+      - generic [ref=f18e249]:
+        - generic [ref=f18e250]:
+          - generic [ref=f18e251]:
+            - paragraph [ref=f18e252]: Who can apply
+            - heading "Five kinds of builders. One program." [level=2] [ref=f18e254]
+          - generic [ref=f18e255]:
+            - link "Startup Pre-product or pre-seed, with a spec and no build team. MVP" [ref=f18e256] [cursor=pointer]:
+              - /url: /apply
+              - generic [ref=f18e257]: Startup
+              - generic [ref=f18e264]: Pre-product or pre-seed, with a spec and no build team.
+              - generic [ref=f18e265]: MVP
+            - link "Business Running on spreadsheets, manual process, and goodwill. CRM" [ref=f18e269] [cursor=pointer]:
+              - /url: /apply
+              - generic [ref=f18e270]: Business
+              - generic [ref=f18e275]: Running on spreadsheets, manual process, and goodwill.
+              - generic [ref=f18e276]: CRM
+            - link "Creator An audience, a product idea, and no engineering. SaaS" [ref=f18e280] [cursor=pointer]:
+              - /url: /apply
+              - generic [ref=f18e281]: Creator
+              - generic [ref=f18e287]: An audience, a product idea, and no engineering.
+              - generic [ref=f18e288]: SaaS
+            - link "Agency Client work you can sell but cannot staff. White-label" [ref=f18e292] [cursor=pointer]:
+              - /url: /apply
+              - generic [ref=f18e293]: Agency
+              - generic [ref=f18e299]: Client work you can sell but cannot staff.
+              - generic [ref=f18e300]: White-label
+            - link "Enterprise Internal systems that outgrew the department that built them. Internal platform" [ref=f18e304] [cursor=pointer]:
+              - /url: /apply
+              - generic [ref=f18e305]: Enterprise
+              - generic [ref=f18e311]: Internal systems that outgrew the department that built them.
+              - generic [ref=f18e312]: Internal platform
+        - paragraph [ref=f18e318]: "Different starting points. Same outcome: something that lasts."
+    - region [ref=f18e321]:
+      - generic [ref=f18e323]:
+        - paragraph [ref=f18e325]: What we build
+        - generic [ref=f18e327]:
+          - heading "One platform. Every capability." [level=2] [ref=f18e328]
+          - paragraph [ref=f18e329]: AI, applications, websites, automation, enterprise systems, and analytics — not six products, but one Builder OS that grows into each capability as you move through it.
+      - generic [ref=f18e330]:
+        - tablist "Builder modules" [ref=f18e331]:
+          - tab "01 Workspace" [selected] [ref=f18e332] [cursor=pointer]:
+            - generic [ref=f18e333]:
+              - generic [ref=f18e334]: "01"
+              - generic [ref=f18e335]: Workspace
+          - tab "02 AI Assistant" [ref=f18e337] [cursor=pointer]:
+            - generic [ref=f18e338]:
+              - generic [ref=f18e339]: "02"
+              - generic [ref=f18e340]: AI Assistant
+          - tab "03 Applications" [ref=f18e341] [cursor=pointer]:
+            - generic [ref=f18e342]:
+              - generic [ref=f18e343]: "03"
+              - generic [ref=f18e344]: Applications
+          - tab "04 Websites" [ref=f18e345] [cursor=pointer]:
+            - generic [ref=f18e346]:
+              - generic [ref=f18e347]: "04"
+              - generic [ref=f18e348]: Websites
+          - tab "05 Automation" [ref=f18e349] [cursor=pointer]:
+            - generic [ref=f18e350]:
+              - generic [ref=f18e351]: "05"
+              - generic [ref=f18e352]: Automation
+          - tab "06 Enterprise" [ref=f18e353] [cursor=pointer]:
+            - generic [ref=f18e354]:
+              - generic [ref=f18e355]: "06"
+              - generic [ref=f18e356]: Enterprise
+          - tab "07 Analytics" [ref=f18e357] [cursor=pointer]:
+            - generic [ref=f18e358]:
+              - generic [ref=f18e359]: "07"
+              - generic [ref=f18e360]: Analytics
+        - generic [ref=f18e361]:
+          - paragraph [ref=f18e362]: One place your whole build lives — projects, tasks, and people.
+          - generic [ref=f18e365]:
+            - generic [ref=f18e366]:
+              - generic [ref=f18e371]: SGXMETA Builder
+              - generic [ref=f18e373]: project · atlas
+              - generic [ref=f18e374]: online
+            - generic [ref=f18e376]:
+              - tablist "Builder modules" [ref=f18e377]:
+                - tab "Workspace" [selected] [ref=f18e378] [cursor=pointer]
+                - tab "AI Assistant" [ref=f18e390] [cursor=pointer]
+                - tab "Applications" [ref=f18e401] [cursor=pointer]
+                - tab "Websites" [ref=f18e410] [cursor=pointer]
+                - tab "Automation" [ref=f18e419] [cursor=pointer]
+                - tab "Enterprise" [ref=f18e430] [cursor=pointer]
+                - tab "Analytics" [ref=f18e439] [cursor=pointer]
+              - tabpanel "01 Workspace" [ref=f18e447]:
+                - generic [ref=f18e449]:
+                  - generic [ref=f18e450]:
+                    - generic [ref=f18e451]:
+                      - generic [ref=f18e452]: Backlog
+                      - generic [ref=f18e453]: "2"
+                    - generic [ref=f18e454]:
+                      - generic [ref=f18e455]: Migrate auth provider
+                      - generic [ref=f18e456]:
+                        - generic [ref=f18e457]: MA
+                        - generic [ref=f18e458]: p1
+                    - generic [ref=f18e459]:
+                      - generic [ref=f18e460]: CSV exports
+                      - generic [ref=f18e461]:
+                        - generic [ref=f18e462]: CE
+                        - generic [ref=f18e463]: p3
+                  - generic [ref=f18e464]:
+                    - generic [ref=f18e465]:
+                      - generic [ref=f18e466]: In progress
+                      - generic [ref=f18e467]: "2"
+                    - generic [ref=f18e468]:
+                      - generic [ref=f18e469]: Dispatch map v2
+                      - generic [ref=f18e470]:
+                        - generic [ref=f18e471]: DM
+                        - generic [ref=f18e472]: p1
+                    - generic [ref=f18e473]:
+                      - generic [ref=f18e474]: Billing retries
+                      - generic [ref=f18e475]:
+                        - generic [ref=f18e476]: BR
+                        - generic [ref=f18e477]: p2
+                  - generic [ref=f18e478]:
+                    - generic [ref=f18e479]:
+                      - generic [ref=f18e480]: Shipped
+                      - generic [ref=f18e481]: "2"
+                    - generic [ref=f18e482]:
+                      - generic [ref=f18e483]: Onboarding flow
+                      - generic [ref=f18e484]:
+                        - generic [ref=f18e485]: OF
+                        - generic [ref=f18e486]: done
+                    - generic [ref=f18e487]:
+                      - generic [ref=f18e488]: Audit log
+                      - generic [ref=f18e489]:
+                        - generic [ref=f18e490]: AL
+                        - generic [ref=f18e491]: done
+              - complementary [ref=f18e492]:
+                - generic [ref=f18e494]:
+                  - generic [ref=f18e495]:
+                    - generic [ref=f18e496]: Activity
+                    - generic [ref=f18e497]: live
+                  - generic [ref=f18e499]:
+                    - generic [ref=f18e500]:
+                      - generic [ref=f18e501]: S
+                      - generic [ref=f18e502]: System workspace ready
+                    - generic [ref=f18e503]:
+                      - generic [ref=f18e504]: LD
+                      - generic [ref=f18e505]: Leo Diaz joined the project
+                    - generic [ref=f18e506]:
+                      - generic [ref=f18e507]: "Y"
+                      - generic [ref=f18e508]: You created 6 tasks
+                  - generic [ref=f18e509]:
+                    - generic [ref=f18e510]: Uptime
+                    - generic [ref=f18e511]:
+                      - generic [ref=f18e512]: 99.98%
+                      - generic [ref=f18e513]: "+0.02"
+            - generic [ref=f18e514]:
+              - generic [ref=f18e515]: Timeline
+              - generic [ref=f18e517]: 1 / 7 capabilities
+    - region [ref=f18e520]:
+      - generic [ref=f18e521]:
+        - paragraph [ref=f18e522]: The journey
+        - generic [ref=f18e525]:
+          - heading "Idea to launch, without the guesswork." [level=2] [ref=f18e527]
+          - paragraph [ref=f18e528]: Every project moves through the same six stages — from the problem you bring us to the product you own outright. No stage is skipped, and nothing is built before the plan is written down.
+        - list [ref=f18e532]:
+          - listitem [ref=f18e533]:
+            - generic [ref=f18e535]: "01"
+            - heading "Idea" [level=3] [ref=f18e536]
+            - generic [ref=f18e537]: By referral
+            - paragraph [ref=f18e538]: You submit the problem, not a spec. A referral or an existing Sagnex account is the way in.
+          - listitem [ref=f18e539]:
+            - generic [ref=f18e541]: "02"
+            - heading "Review" [level=3] [ref=f18e542]
+            - generic [ref=f18e543]: Five working days
+            - paragraph [ref=f18e544]: We weigh feasibility, scope, and fit — then tell you plainly whether it belongs here.
+          - listitem [ref=f18e545]:
+            - generic [ref=f18e547]: "03"
+            - heading "Strategy" [level=3] [ref=f18e548]
+            - generic [ref=f18e549]: Written down
+            - paragraph [ref=f18e550]: Architecture, stack, timeline, and cost, agreed in writing before a line is built.
+          - listitem [ref=f18e551]:
+            - generic [ref=f18e553]: "04"
+            - heading "Build" [level=3] [ref=f18e554]
+            - generic [ref=f18e555]: In increments
+            - paragraph [ref=f18e556]: A dedicated team ships in reviewable increments. You watch it take shape, not a black box.
+          - listitem [ref=f18e557]:
+            - generic [ref=f18e559]: "05"
+            - heading "Launch" [level=3] [ref=f18e560]
+            - generic [ref=f18e561]: Deploy & handover
+            - paragraph [ref=f18e562]: We deploy, migrate, hand over the keys, and leave the documentation behind.
+          - listitem [ref=f18e563]:
+            - generic [ref=f18e565]: "06"
+            - heading "Support" [level=3] [ref=f18e566]
+            - generic [ref=f18e567]: After launch
+            - paragraph [ref=f18e568]: The program does not end at launch. What we build stays supported, and stays yours.
+    - region [ref=f18e570]:
+      - generic [ref=f18e571]:
+        - generic [ref=f18e572]:
+          - generic [ref=f18e573]:
+            - paragraph [ref=f18e574]: The handover
+            - heading "Yours to keep." [level=2] [ref=f18e576]
+            - paragraph [ref=f18e577]: Builder OS is how we build. This is what you walk away with. Every build is handed over in full, and all of it belongs to you.
+            - list [ref=f18e578]:
+              - listitem [ref=f18e579]:
+                - generic [ref=f18e581]: I
+              - listitem [ref=f18e582]:
+                - generic [ref=f18e584]: II
+              - listitem [ref=f18e585]:
+                - generic [ref=f18e587]: III
+              - listitem [ref=f18e588]:
+                - generic [ref=f18e590]: IV
+              - listitem [ref=f18e591]:
+                - generic [ref=f18e593]: V
+          - list [ref=f18e594]:
+            - listitem [ref=f18e595]:
+              - generic [ref=f18e597]:
+                - generic [ref=f18e598]: Your product, live at your own web address.
+                - generic [ref=f18e599]:
+                  - generic [ref=f18e600]: I
+                  - heading "The live product" [level=3] [ref=f18e601]
+                - paragraph [ref=f18e603]: It exists on the internet, at your address, from day one.
+                - generic [ref=f18e606]:
+                  - generic [ref=f18e611]: yourproduct.com
+                  - generic [ref=f18e612]: live
+            - listitem [ref=f18e615]:
+              - generic [ref=f18e617]:
+                - generic [ref=f18e618]: The complete source code, in a repository owned by you.
+                - generic [ref=f18e619]:
+                  - generic [ref=f18e620]: II
+                  - heading "The source code" [level=3] [ref=f18e621]
+                - paragraph [ref=f18e623]: Every line, in a repository that is yours. No black box, no dependency on us.
+                - generic [ref=f18e626]:
+                  - generic [ref=f18e627]: sagnex/your-product
+                  - generic [ref=f18e628]: main
+                  - generic [ref=f18e629]: Owned by you
+            - listitem [ref=f18e640]:
+              - generic [ref=f18e642]:
+                - generic [ref=f18e643]: Documentation covering setup, architecture, and handover.
+                - generic [ref=f18e644]:
+                  - generic [ref=f18e645]: III
+                  - heading "The documentation" [level=3] [ref=f18e646]
+                - paragraph [ref=f18e648]: Written down, so the next person never has to guess how it works.
+                - generic [ref=f18e650]:
+                  - generic [ref=f18e651]: README
+                  - generic [ref=f18e653]:
+                    - generic [ref=f18e654]: How it works
+                    - generic [ref=f18e655]:
+                      - generic [ref=f18e656]: Setup
+                      - generic [ref=f18e659]: Architecture
+                      - generic [ref=f18e662]: Handover
+            - listitem [ref=f18e665]:
+              - generic [ref=f18e667]:
+                - generic [ref=f18e668]: Hosting, domain, and every account transferred into your name.
+                - generic [ref=f18e669]:
+                  - generic [ref=f18e670]: IV
+                  - heading "The keys" [level=3] [ref=f18e671]
+                - paragraph [ref=f18e673]: Hosting, domain, and every account — transferred into your name. Not rented. Yours.
+                - generic [ref=f18e675]:
+                  - generic [ref=f18e676]:
+                    - generic [ref=f18e681]: Hosting
+                    - generic [ref=f18e682]: in your name
+                  - generic [ref=f18e683]:
+                    - generic [ref=f18e688]: Domain
+                    - generic [ref=f18e689]: in your name
+                  - generic [ref=f18e690]:
+                    - generic [ref=f18e695]: Analytics
+                    - generic [ref=f18e696]: in your name
+            - listitem [ref=f18e697]:
+              - generic [ref=f18e699]:
+                - generic [ref=f18e700]: Ongoing support that continues past launch.
+                - generic [ref=f18e701]:
+                  - generic [ref=f18e702]: V
+                  - heading "The team, still there" [level=3] [ref=f18e703]
+                - paragraph [ref=f18e705]: Handover is not goodbye. Support continues after launch — the last stage of the program, not an afterthought.
+                - generic [ref=f18e714]:
+                  - generic [ref=f18e715]: Launch
+                  - generic [ref=f18e716]: Ongoing
+        - generic [ref=f18e717]:
+          - paragraph [ref=f18e718]: Everything here is yours to keep. The only thing we need is the idea.
+          - link "Apply to build" [ref=f18e719] [cursor=pointer]:
+            - /url: /apply
+    - region [ref=f18e724]:
+      - generic [ref=f18e725]:
+        - paragraph [ref=f18e726]: The application
+        - generic [ref=f18e728]:
+          - heading "Start building in ten minutes." [level=2] [ref=f18e730]
+          - paragraph [ref=f18e731]: Describe what you want built. We read it as you type — the product, the features, the architecture — then carry it straight into your application.
+        - generic [ref=f18e732]:
+          - generic [ref=f18e733]:
+            - paragraph [ref=f18e734]: Not a form to endure — a short conversation with the team that will build it. Say what you want, and watch it take shape as you type.
+            - generic [ref=f18e735]:
+              - generic [ref=f18e736]:
+                - definition [ref=f18e737]:
+                  - generic [ref=f18e738]: 10 min
+                - term [ref=f18e739]: Time to apply
+              - generic [ref=f18e740]:
+                - definition [ref=f18e741]: "4"
+                - term [ref=f18e742]: Questions
+              - generic [ref=f18e743]:
+                - definition [ref=f18e744]:
+                  - generic [ref=f18e745]: 5 days
+                - term [ref=f18e746]: First response
+              - generic [ref=f18e747]:
+                - definition [ref=f18e748]: "6"
+                - term [ref=f18e749]: Build categories
+            - generic [ref=f18e750]:
+              - paragraph [ref=f18e751]: Your application, in five steps
+              - list [ref=f18e752]:
+                - listitem [ref=f18e754]:
+                  - generic [ref=f18e756]: Idea
+                  - generic [ref=f18e757]: Now
+                - listitem [ref=f18e758]:
+                  - generic [ref=f18e760]: Requirements
+                - listitem [ref=f18e761]:
+                  - generic [ref=f18e763]: AI analysis
+                - listitem [ref=f18e764]:
+                  - generic [ref=f18e766]: Builder review
+                - listitem [ref=f18e767]:
+                  - generic [ref=f18e769]: Kickoff
+          - generic [ref=f18e771]:
+            - generic [ref=f18e772]:
+              - generic [ref=f18e773]: AI Builder · Draft
+              - generic [ref=f18e776]: Autosave on
+            - generic [ref=f18e779]:
+              - generic [ref=f18e780]:
+                - generic [ref=f18e781]: Describe what you want built
+                - generic [ref=f18e782]:
+                  - textbox "Describe what you want built" [ref=f18e783]
+                  - generic: A scheduling and dispatch app for 40 field crews across three regions…
+                - paragraph [ref=f18e784]: 0 / 1000
+              - generic [ref=f18e785]:
+                - generic [ref=f18e786]: Live analysis
+                - paragraph [ref=f18e788]: Start typing — we detect the product, features, and shape as you go.
+              - generic [ref=f18e789]:
+                - generic [ref=f18e790]:
+                  - generic [ref=f18e791]: Application strength
+                  - generic [ref=f18e792]:
+                    - generic [ref=f18e793]: "0"
+                    - generic [ref=f18e794]: —
+                - paragraph [ref=f18e797]: Your idea is scored on how clearly a reviewer can picture it.
+              - generic [ref=f18e798]:
+                - generic [ref=f18e799]: Architecture preview
+                - list [ref=f18e800]:
+                  - listitem [ref=f18e801]:
+                    - generic [ref=f18e803]: Frontend
+                  - listitem [ref=f18e804]:
+                    - generic [ref=f18e806]: Backend
+                  - listitem [ref=f18e807]:
+                    - generic [ref=f18e809]: Database
+                  - listitem [ref=f18e810]:
+                    - generic [ref=f18e812]: Authentication
+                  - listitem [ref=f18e813]:
+                    - generic [ref=f18e815]: Storage
+                  - listitem [ref=f18e816]:
+                    - generic [ref=f18e818]: Deployment
+              - generic [ref=f18e819]:
+                - generic [ref=f18e820]: Build type
+                - radiogroup "Build type" [ref=f18e821]:
+                  - radio "Website Public, fast, owned" [ref=f18e822] [cursor=pointer]:
+                    - generic [ref=f18e823]: Website
+                    - generic [ref=f18e827]: Public, fast, owned
+                  - radio "App Opened every day" [ref=f18e828] [cursor=pointer]:
+                    - generic [ref=f18e829]: App
+                    - generic [ref=f18e833]: Opened every day
+                  - radio "SaaS Multi-tenant product" [ref=f18e834] [cursor=pointer]:
+                    - generic [ref=f18e835]: SaaS
+                    - generic [ref=f18e839]: Multi-tenant product
+                  - radio "AI Models put to work" [ref=f18e840] [cursor=pointer]:
+                    - generic [ref=f18e841]: AI
+                    - generic [ref=f18e845]: Models put to work
+                  - radio "Automation Manual steps, removed" [ref=f18e846] [cursor=pointer]:
+                    - generic [ref=f18e847]: Automation
+                    - generic [ref=f18e851]: Manual steps, removed
+                  - radio "Enterprise Holds under load" [ref=f18e852] [cursor=pointer]:
+                    - generic [ref=f18e853]: Enterprise
+                    - generic [ref=f18e857]: Holds under load
+              - generic [ref=f18e858]:
+                - button "Continue →" [disabled] [ref=f18e859]
+                - paragraph [ref=f18e860]: Add a build type and a little more detail to continue.
+    - region [ref=f18e862]:
+      - generic [ref=f18e864]:
+        - generic [ref=f18e865]:
+          - paragraph [ref=f18e866]: Questions
+          - heading "Before you apply." [level=2] [ref=f18e868]
+          - link "More questions →" [ref=f18e869] [cursor=pointer]:
+            - /url: /faq
+        - list [ref=f18e871]:
+          - listitem [ref=f18e872]:
+            - heading [level=3] [ref=f18e873]:
+              - button "Who can apply?" [expanded] [ref=f18e874] [cursor=pointer]:
+                - generic [ref=f18e876]: +
+            - region "Who can apply?" [ref=f18e877]:
+              - generic [ref=f18e878]: Existing Sagnex users, and anyone referred by one.
+          - listitem [ref=f18e880]:
+            - heading [level=3] [ref=f18e881]:
+              - button "What does it cost to apply?" [ref=f18e882] [cursor=pointer]:
+                - generic [ref=f18e884]: +
+            - region "What does it cost to apply?":
+              - generic: Nothing. Scope and cost are agreed after review.
+          - listitem [ref=f18e886]:
+            - heading [level=3] [ref=f18e887]:
+              - button "What kinds of things do you build?" [ref=f18e888] [cursor=pointer]:
+                - generic [ref=f18e890]: +
+            - region "What kinds of things do you build?":
+              - generic: Websites, apps, SaaS, AI products, automation, internal tools, and enterprise systems.
+          - listitem [ref=f18e892]:
+            - heading [level=3] [ref=f18e893]:
+              - button "How long does review take?" [ref=f18e894] [cursor=pointer]:
+                - generic [ref=f18e896]: +
+            - region "How long does review take?":
+              - generic: Five working days.
+          - listitem [ref=f18e898]:
+            - heading [level=3] [ref=f18e899]:
+              - button "Do I need a spec?" [ref=f18e900] [cursor=pointer]:
+                - generic [ref=f18e902]: +
+            - region "Do I need a spec?":
+              - generic: No. Bring the problem; strategy is part of the program.
+          - listitem [ref=f18e904]:
+            - heading [level=3] [ref=f18e905]:
+              - button "What happens after launch?" [ref=f18e906] [cursor=pointer]:
+                - generic [ref=f18e908]: +
+            - region "What happens after launch?":
+              - generic: Support continues. That is the last stage of the journey, not an add-on.
+  - contentinfo [ref=f18e910]:
+    - generic [ref=f18e911]:
+      - generic [ref=f18e912]:
+        - paragraph [ref=f18e913]: Have an idea? Bring it.
+        - link "Apply to build" [ref=f18e914] [cursor=pointer]:
+          - /url: /apply
+      - generic [ref=f18e915]:
+        - navigation "Program" [ref=f18e916]:
+          - paragraph [ref=f18e917]: Program
+          - list [ref=f18e918]:
+            - listitem [ref=f18e919]:
+              - link "Overview" [ref=f18e920] [cursor=pointer]:
+                - /url: /program
+            - listitem [ref=f18e921]:
+              - link "What we build" [ref=f18e922] [cursor=pointer]:
+                - /url: /#build
+            - listitem [ref=f18e923]:
+              - link "Builder journey" [ref=f18e924] [cursor=pointer]:
+                - /url: /#journey
+            - listitem [ref=f18e925]:
+              - link "Who can apply" [ref=f18e926] [cursor=pointer]:
+                - /url: /#who
+        - navigation "Apply" [ref=f18e927]:
+          - paragraph [ref=f18e928]: Apply
+          - list [ref=f18e929]:
+            - listitem [ref=f18e930]:
+              - link "Start application" [ref=f18e931] [cursor=pointer]:
+                - /url: /apply
+            - listitem [ref=f18e932]:
+              - link "Eligibility" [ref=f18e933] [cursor=pointer]:
+                - /url: /program#eligibility
+            - listitem [ref=f18e934]:
+              - link "Referrals" [ref=f18e935] [cursor=pointer]:
+                - /url: /program#referrals
+        - navigation "Resources" [ref=f18e936]:
+          - paragraph [ref=f18e937]: Resources
+          - list [ref=f18e938]:
+            - listitem [ref=f18e939]:
+              - link "FAQ" [ref=f18e940] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=f18e941]: Support
+            - listitem [ref=f18e942]: Status
+        - navigation "Legal" [ref=f18e943]:
+          - paragraph [ref=f18e944]: Legal
+          - list [ref=f18e945]:
+            - listitem [ref=f18e946]:
+              - link "Privacy" [ref=f18e947] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f18e948]:
+              - link "Terms" [ref=f18e949] [cursor=pointer]:
+                - /url: /terms
+      - generic [ref=f18e950]:
+        - generic [ref=f18e951]:
+          - generic [ref=f18e952]: Sagnex
+          - generic [ref=f18e953]: SGXMeta
+        - paragraph [ref=f18e954]: © 2026 Sagnex. All rights reserved.
+        - paragraph [ref=f18e955]: Builder Program · Open

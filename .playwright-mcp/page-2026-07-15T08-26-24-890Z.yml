@@ -1,0 +1,647 @@
+- generic:
+  - link:
+    - /url: "#main"
+    - text: Skip to content
+  - banner:
+    - generic:
+      - link:
+        - /url: /
+        - generic: Sagenex
+      - generic:
+        - button [expanded]
+  - main:
+    - region:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Sagenex Builder Program
+            - heading [level=1]:
+              - generic: We build.
+              - generic: You grow.
+              - generic: Together.
+            - paragraph: The Sagenex Builder Program pairs your idea with an in-house engineering team — we design, build, and ship the product, then stay on to help the business grow.
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Custom Tech Solutions
+                  - generic: Web, mobile & AI — designed and built in-house.
+              - generic:
+                - generic:
+                  - generic: Technical Support
+                  - generic: Reliable, scalable, and there long after launch.
+            - generic:
+              - link:
+                - /url: /apply
+                - text: Apply to build
+              - link:
+                - /url: /program
+                - text: See how it works
+            - paragraph: Open to Sagenex users and anyone they refer
+          - generic:
+            - generic:
+              - generic:
+                - paragraph: Your Vision, Our Technology.
+                - list:
+                  - listitem:
+                    - generic: End-to-end Development
+                  - listitem:
+                    - generic: Scalable Architecture
+                  - listitem:
+                    - generic: Agile & Transparent Process
+                  - listitem:
+                    - generic: Ongoing Support
+            - generic:
+              - generic:
+                - generic:
+                  - generic: 9:41
+                  - generic:
+                    - paragraph: Dashboard
+                  - generic:
+                    - generic:
+                      - paragraph: Revenue
+                      - generic: ▲ 18%
+                    - paragraph: $12,45,800
+                  - paragraph: Recent activity
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: "Order #3548"
+                        - generic: Completed
+                      - generic: 2m ago
+                    - generic:
+                      - generic:
+                        - generic: "Order #3547"
+                        - generic: Shipping
+                      - generic: 10m ago
+                    - generic:
+                      - generic:
+                        - generic: "Order #3546"
+                        - generic: Pending
+                      - generic: 1h ago
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Powered by
+                  - paragraph: Sagenex Engineering Team
+                  - generic:
+                    - generic:
+                      - generic: AR
+                      - generic: MT
+                      - generic: JO
+                      - generic: LD
+                      - generic: KP
+                      - generic: 15+
+                    - generic: Experts On Board
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=2]: Who Can Apply?
+              - paragraph: Open for all Sagenex users and users referred by Sagenex.
+            - list:
+              - listitem:
+                - generic:
+                  - generic: Startups
+                  - generic: Building the future
+              - listitem:
+                - generic:
+                  - generic: Small Businesses
+                  - generic: Going digital
+              - listitem:
+                - generic:
+                  - generic: Enterprises
+                  - generic: Scaling operations
+              - listitem:
+                - generic:
+                  - generic: Creators
+                  - generic: Turning ideas into products
+              - listitem:
+                - generic:
+                  - generic: Anyone
+                  - generic: With a vision
+    - region:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: 50+
+              - generic: Projects Delivered
+          - generic:
+            - generic:
+              - generic: 30+
+              - generic: Happy Clients
+          - generic:
+            - generic:
+              - generic: 15+
+              - generic: Tech Experts
+          - generic:
+            - generic:
+              - generic: 24/7
+              - generic: Support Availability
+    - region:
+      - generic:
+        - generic: The Builder Program bridges the gap between an idea and the team that builds it.
+        - generic:
+          - generic:
+            - paragraph: Why this exists
+          - generic:
+            - heading [level=2]: Most ideas die in the gap between knowing what to build and having someone to build it.
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: The idea
+                  - generic: Sagnex
+                  - generic: Someone to build it
+          - generic:
+            - paragraph: The gap is rarely a shortage of ambition. It is a shortage of capacity — the teams, the architecture, the timelines, and the true cost of turning an idea into something real.
+            - paragraph: The Builder Program closes that gap. Sagnex takes the idea through review, strategy, build, and launch — and stays on after it ships. It is open to existing Sagnex users and anyone they refer.
+          - list:
+            - listitem: Reviewed in days
+            - listitem: Scoped before built
+            - listitem: Supported after launch
+    - region:
+      - generic:
+        - generic:
+          - generic:
+            - paragraph: What we build
+          - generic:
+            - heading [level=2]: One platform. Every capability.
+            - paragraph: AI, applications, websites, automation, enterprise systems, and analytics — not six products, but one Builder OS that grows into each capability as you move through it.
+      - generic:
+        - tablist:
+          - tab [selected]:
+            - generic:
+              - generic: "01"
+              - generic: Workspace
+          - tab:
+            - generic:
+              - generic: "02"
+              - generic: AI Assistant
+          - tab:
+            - generic:
+              - generic: "03"
+              - generic: Applications
+          - tab:
+            - generic:
+              - generic: "04"
+              - generic: Websites
+          - tab:
+            - generic:
+              - generic: "05"
+              - generic: Automation
+          - tab:
+            - generic:
+              - generic: "06"
+              - generic: Enterprise
+          - tab:
+            - generic:
+              - generic: "07"
+              - generic: Analytics
+        - generic:
+          - paragraph: One place your whole build lives — projects, tasks, and people.
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: SGXMETA Builder
+                  - generic: online
+                - generic:
+                  - tablist:
+                    - tab [selected]
+                    - tab
+                    - tab
+                    - tab
+                    - tab
+                    - tab
+                    - tab
+                  - tabpanel:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Backlog
+                            - generic: "2"
+                          - generic:
+                            - generic: Migrate auth provider
+                            - generic:
+                              - generic: MA
+                              - generic: p1
+                          - generic:
+                            - generic: CSV exports
+                            - generic:
+                              - generic: CE
+                              - generic: p3
+                        - generic:
+                          - generic:
+                            - generic: In progress
+                            - generic: "2"
+                          - generic:
+                            - generic: Dispatch map v2
+                            - generic:
+                              - generic: DM
+                              - generic: p1
+                          - generic:
+                            - generic: Billing retries
+                            - generic:
+                              - generic: BR
+                              - generic: p2
+                        - generic:
+                          - generic:
+                            - generic: Shipped
+                            - generic: "2"
+                          - generic:
+                            - generic: Onboarding flow
+                            - generic:
+                              - generic: OF
+                              - generic: done
+                          - generic:
+                            - generic: Audit log
+                            - generic:
+                              - generic: AL
+                              - generic: done
+                - generic: Timeline
+    - region:
+      - generic:
+        - paragraph: The journey
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=2]: Idea to launch, without the guesswork.
+            - paragraph: Every project moves through the same six stages — from the problem you bring us to the product you own outright. No stage is skipped, and nothing is built before the plan is written down.
+        - generic:
+          - list:
+            - listitem:
+              - generic:
+                - text: "01"
+                - heading [level=3]: Idea
+                - generic: By referral
+                - paragraph: You submit the problem, not a spec. A referral or an existing Sagnex account is the way in.
+            - listitem:
+              - generic:
+                - text: "02"
+                - heading [level=3]: Review
+                - generic: Five working days
+                - paragraph: We weigh feasibility, scope, and fit — then tell you plainly whether it belongs here.
+            - listitem:
+              - generic:
+                - text: "03"
+                - heading [level=3]: Strategy
+                - generic: Written down
+                - paragraph: Architecture, stack, timeline, and cost, agreed in writing before a line is built.
+            - listitem:
+              - generic:
+                - text: "04"
+                - heading [level=3]: Build
+                - generic: In increments
+                - paragraph: A dedicated team ships in reviewable increments. You watch it take shape, not a black box.
+            - listitem:
+              - generic:
+                - text: "05"
+                - heading [level=3]: Launch
+                - generic: Deploy & handover
+                - paragraph: We deploy, migrate, hand over the keys, and leave the documentation behind.
+            - listitem:
+              - generic:
+                - text: "06"
+                - heading [level=3]: Support
+                - generic: After launch
+                - paragraph: The program does not end at launch. What we build stays supported, and stays yours.
+    - region:
+      - generic:
+        - generic:
+          - generic:
+            - paragraph: The handover
+            - heading [level=2]: Yours to keep.
+            - paragraph: Builder OS is how we build. This is what you walk away with. Every build is handed over in full, and all of it belongs to you.
+            - list:
+              - listitem:
+                - generic: I
+              - listitem:
+                - generic: II
+              - listitem:
+                - generic: III
+              - listitem:
+                - generic: IV
+              - listitem:
+                - generic: V
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: Your product, live at your own web address.
+                  - generic:
+                    - generic: I
+                    - heading [level=3]: The live product
+                  - paragraph: It exists on the internet, at your address, from day one.
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: yourproduct.com
+                        - generic: live
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: The complete source code, in a repository owned by you.
+                  - generic:
+                    - generic: II
+                    - heading [level=3]: The source code
+                  - paragraph: Every line, in a repository that is yours. No black box, no dependency on us.
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: sagnex/your-product
+                        - generic: main
+                        - generic: Owned by you
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: Documentation covering setup, architecture, and handover.
+                  - generic:
+                    - generic: III
+                    - heading [level=3]: The documentation
+                  - paragraph: Written down, so the next person never has to guess how it works.
+                  - generic:
+                    - generic:
+                      - generic: README
+                      - generic:
+                        - generic: How it works
+                        - generic:
+                          - generic: Setup
+                          - generic: Architecture
+                          - generic: Handover
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: Hosting, domain, and every account transferred into your name.
+                  - generic:
+                    - generic: IV
+                    - heading [level=3]: The keys
+                  - paragraph: Hosting, domain, and every account — transferred into your name. Not rented. Yours.
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Hosting
+                        - generic: in your name
+                      - generic:
+                        - generic: Domain
+                        - generic: in your name
+                      - generic:
+                        - generic: Analytics
+                        - generic: in your name
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: Ongoing support that continues past launch.
+                  - generic:
+                    - generic: V
+                    - heading [level=3]: The team, still there
+                  - paragraph: Handover is not goodbye. Support continues after launch — the last stage of the program, not an afterthought.
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Launch
+                        - generic: Ongoing
+        - generic:
+          - paragraph: Everything here is yours to keep. The only thing we need is the idea.
+          - link:
+            - /url: /apply
+            - generic: Apply to build
+    - region "Start building in ten minutes.":
+      - generic:
+        - paragraph: The application
+        - generic:
+          - generic:
+            - heading [level=2]: Start building in ten minutes.
+          - paragraph: Describe what you want built. We read it as you type — the product, the features, the architecture — then carry it straight into your application.
+        - generic:
+          - generic:
+            - paragraph: Not a form to endure — a short conversation with the team that will build it. Say what you want, and watch it take shape as you type.
+            - generic:
+              - generic:
+                - definition:
+                  - generic: 10 min
+                - term: Time to apply
+              - generic:
+                - definition: "4"
+                - term: Questions
+              - generic:
+                - definition:
+                  - generic: 5 days
+                - term: First response
+              - generic:
+                - definition: "6"
+                - term: Build categories
+            - generic:
+              - paragraph: Your application, in five steps
+              - list:
+                - listitem:
+                  - generic: Idea
+                  - generic: Now
+                - listitem:
+                  - generic: Requirements
+                - listitem:
+                  - generic: AI analysis
+                - listitem:
+                  - generic: Builder review
+                - listitem:
+                  - generic: Kickoff
+          - generic:
+            - generic:
+              - generic:
+                - generic: AI Builder · Draft
+                - generic: Autosave on
+              - generic:
+                - generic:
+                  - generic: Describe what you want built
+                  - generic:
+                    - textbox
+                    - generic: A scheduling and dispatch app for 40 field crews across three regions…
+                  - paragraph: 0 / 1000
+                - generic:
+                  - generic: Live analysis
+                  - generic:
+                    - paragraph: Start typing — we detect the product, features, and shape as you go.
+                - generic:
+                  - generic:
+                    - generic: Application strength
+                    - generic:
+                      - generic: "0"
+                      - generic: —
+                  - paragraph: Your idea is scored on how clearly a reviewer can picture it.
+                - generic:
+                  - generic: Architecture preview
+                  - list:
+                    - listitem:
+                      - generic: Frontend
+                    - listitem:
+                      - generic: Backend
+                    - listitem:
+                      - generic: Database
+                    - listitem:
+                      - generic: Authentication
+                    - listitem:
+                      - generic: Storage
+                    - listitem:
+                      - generic: Deployment
+                - generic:
+                  - generic: Build type
+                  - radiogroup:
+                    - radio:
+                      - generic: Website
+                      - generic: Public, fast, owned
+                    - radio:
+                      - generic: App
+                      - generic: Opened every day
+                    - radio:
+                      - generic: SaaS
+                      - generic: Multi-tenant product
+                    - radio:
+                      - generic: AI
+                      - generic: Models put to work
+                    - radio:
+                      - generic: Automation
+                      - generic: Manual steps, removed
+                    - radio:
+                      - generic: Enterprise
+                      - generic: Holds under load
+                - generic:
+                  - button [disabled]: Continue →
+                  - paragraph: Add a build type and a little more detail to continue.
+    - region:
+      - generic:
+        - generic:
+          - generic:
+            - paragraph: Questions
+            - heading [level=2]: Before you apply.
+            - link:
+              - /url: /faq
+              - text: More questions →
+          - generic:
+            - list:
+              - listitem:
+                - heading [level=3]:
+                  - button [expanded]:
+                    - generic: Who can apply?
+                    - generic: +
+                - region:
+                  - generic: Existing Sagnex users, and anyone referred by one.
+              - listitem:
+                - heading [level=3]:
+                  - button:
+                    - generic: What does it cost to apply?
+                    - generic: +
+                - generic: Nothing. Scope and cost are agreed after review.
+              - listitem:
+                - heading [level=3]:
+                  - button:
+                    - generic: What kinds of things do you build?
+                    - generic: +
+                - generic: Websites, apps, SaaS, AI products, automation, internal tools, and enterprise systems.
+              - listitem:
+                - heading [level=3]:
+                  - button:
+                    - generic: How long does review take?
+                    - generic: +
+                - generic: Five working days.
+              - listitem:
+                - heading [level=3]:
+                  - button:
+                    - generic: Do I need a spec?
+                    - generic: +
+                - generic: No. Bring the problem; strategy is part of the program.
+              - listitem:
+                - heading [level=3]:
+                  - button:
+                    - generic: What happens after launch?
+                    - generic: +
+                - generic: Support continues. That is the last stage of the journey, not an add-on.
+  - contentinfo:
+    - generic:
+      - generic:
+        - paragraph: Have an idea? Bring it.
+        - link:
+          - /url: /apply
+          - text: Apply to build
+      - generic:
+        - navigation:
+          - paragraph: Program
+          - list:
+            - listitem:
+              - link:
+                - /url: /program
+                - text: Overview
+            - listitem:
+              - link:
+                - /url: /#build
+                - text: What we build
+            - listitem:
+              - link:
+                - /url: /#journey
+                - text: Builder journey
+            - listitem:
+              - link:
+                - /url: /#who
+                - text: Who can apply
+        - navigation:
+          - paragraph: Apply
+          - list:
+            - listitem:
+              - link:
+                - /url: /apply
+                - text: Start application
+            - listitem:
+              - link:
+                - /url: /program#eligibility
+                - text: Eligibility
+            - listitem:
+              - link:
+                - /url: /program#referrals
+                - text: Referrals
+        - navigation:
+          - paragraph: Resources
+          - list:
+            - listitem:
+              - link:
+                - /url: /faq
+                - text: FAQ
+            - listitem: Support
+            - listitem: Status
+        - navigation:
+          - paragraph: Legal
+          - list:
+            - listitem:
+              - link:
+                - /url: /privacy
+                - text: Privacy
+            - listitem:
+              - link:
+                - /url: /terms
+                - text: Terms
+      - generic:
+        - generic:
+          - generic: Sagnex
+          - generic: SGXMeta
+        - paragraph: © 2026 Sagnex. All rights reserved.
+        - paragraph: Builder Program · Open
+  - button "Open Next.js Dev Tools" [ref=f20e857] [cursor=pointer]
+  - alert
+  - dialog [ref=f20e863]:
+    - heading "Sagenex navigation" [level=2] [ref=f20e864]
+    - generic [ref=f20e865]:
+      - generic [ref=f20e866]: Sagenex
+      - button "Close menu" [active] [ref=f20e868] [cursor=pointer]
+    - navigation "Primary" [ref=f20e871]:
+      - link "SGGOLD" [ref=f20e872] [cursor=pointer]:
+        - /url: "#"
+      - link "SGBN" [ref=f20e873] [cursor=pointer]:
+        - /url: "#"
+      - link "SGSE" [ref=f20e874] [cursor=pointer]:
+        - /url: "#"
+      - link "SGChain" [ref=f20e875] [cursor=pointer]:
+        - /url: "#"
+      - link "SG5Traders" [ref=f20e876] [cursor=pointer]:
+        - /url: "#"
+      - link "Download App" [ref=f20e877] [cursor=pointer]:
+        - /url: "#"
+    - link "Login" [ref=f20e878] [cursor=pointer]:
+      - /url: "#"

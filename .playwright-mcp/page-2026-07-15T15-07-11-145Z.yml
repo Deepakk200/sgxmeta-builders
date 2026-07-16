@@ -1,0 +1,222 @@
+- generic [active] [ref=f56e1]:
+  - link "Skip to content" [ref=f56e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f56e3]:
+    - generic [ref=f56e4]:
+      - link "Sagenex" [ref=f56e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary" [ref=f56e7]:
+        - link "SGGOLD" [ref=f56e8] [cursor=pointer]:
+          - /url: "#"
+        - link "SGBN" [ref=f56e9] [cursor=pointer]:
+          - /url: "#"
+        - link "SGSE" [ref=f56e10] [cursor=pointer]:
+          - /url: "#"
+        - link "SGChain" [ref=f56e11] [cursor=pointer]:
+          - /url: "#"
+        - link "SG5Traders" [ref=f56e12] [cursor=pointer]:
+          - /url: "#"
+        - link "Download App" [ref=f56e13] [cursor=pointer]:
+          - /url: "#"
+      - link "Login" [ref=f56e15] [cursor=pointer]:
+        - /url: "#"
+  - main [ref=f56e16]:
+    - region [ref=f56e17]:
+      - generic [ref=f56e19]:
+        - generic [ref=f56e20]:
+          - generic [ref=f56e21]: Sagenex Builder Program
+          - heading "We Build. You Grow. Together." [level=1] [ref=f56e25]:
+            - generic [ref=f56e26]: We Build.
+            - generic [ref=f56e27]: You Grow.
+            - generic [ref=f56e28]: Together.
+          - paragraph [ref=f56e29]: The Sagenex Builder Program empowers businesses with custom tech solutions and expert support from our in-house engineering team.
+          - generic [ref=f56e30]:
+            - generic [ref=f56e35]:
+              - generic [ref=f56e36]: Custom Tech Solutions
+              - generic [ref=f56e37]: Web, Mobile, AI & More
+            - generic [ref=f56e45]:
+              - generic [ref=f56e46]: Technical Support
+              - generic [ref=f56e47]: Reliable. Scalable. Fast.
+          - generic [ref=f56e48]:
+            - link "Apply to Build" [ref=f56e49] [cursor=pointer]:
+              - /url: /apply
+            - link [ref=f56e52] [cursor=pointer]:
+              - /url: /program
+          - paragraph [ref=f56e56]: Open to Sagenex users and anyone they refer
+        - generic [ref=f56e59]:
+          - generic [ref=f56e62]:
+            - generic [ref=f56e68]:
+              - generic [ref=f56e69]: builder.js
+              - generic [ref=f56e70]: routes.js
+              - generic [ref=f56e71]: App.tsx
+            - generic [ref=f56e72]:
+              - generic [ref=f56e73]:
+                - generic [ref=f56e74]: "1"
+                - code [ref=f56e75]: // builder.js — your idea, in production
+              - generic [ref=f56e76]:
+                - generic [ref=f56e77]: "2"
+                - code [ref=f56e78]: "export async function build(idea) {"
+              - generic [ref=f56e79]:
+                - generic [ref=f56e80]: "3"
+                - code [ref=f56e81]: "const team = assemble({"
+              - generic [ref=f56e82]:
+                - generic [ref=f56e83]: "4"
+                - code [ref=f56e84]: "engineers: 15,"
+              - generic [ref=f56e85]:
+                - generic [ref=f56e86]: "5"
+                - code [ref=f56e87]: "stack: ['web', 'mobile', 'ai'],"
+              - generic [ref=f56e88]:
+                - generic [ref=f56e89]: "6"
+                - code [ref=f56e90]: "support: 'ongoing',"
+              - generic [ref=f56e91]:
+                - generic [ref=f56e92]: "7"
+                - code [ref=f56e93]: "})"
+              - generic [ref=f56e94]: "8"
+              - generic [ref=f56e96]:
+                - generic [ref=f56e97]: "9"
+                - code [ref=f56e98]: const product = await team.ship(idea)
+              - generic [ref=f56e99]:
+                - generic [ref=f56e100]: "10"
+                - code [ref=f56e101]: return product.launch()
+              - generic [ref=f56e102]:
+                - generic [ref=f56e103]: "11"
+                - code [ref=f56e104]: "}"
+          - generic [ref=f56e106]:
+            - paragraph [ref=f56e107]: Your Vision, Our Technology.
+            - list [ref=f56e108]:
+              - listitem [ref=f56e109]:
+                - generic [ref=f56e113]: End-to-end Development
+              - listitem [ref=f56e114]:
+                - generic [ref=f56e118]: Scalable Architecture
+              - listitem [ref=f56e119]:
+                - generic [ref=f56e123]: Agile & Transparent Process
+              - listitem [ref=f56e124]:
+                - generic [ref=f56e128]: Ongoing Support
+          - generic [ref=f56e131]:
+            - generic [ref=f56e132]: 9:41
+            - paragraph [ref=f56e140]: Dashboard
+            - generic [ref=f56e142]:
+              - generic [ref=f56e143]:
+                - paragraph [ref=f56e144]: Revenue
+                - generic [ref=f56e145]: ▲ 18%
+              - paragraph [ref=f56e146]: $12,45,800
+            - paragraph [ref=f56e149]: Recent Activity
+            - generic [ref=f56e150]:
+              - generic [ref=f56e151]:
+                - generic [ref=f56e153]:
+                  - generic [ref=f56e154]: "Order #S548"
+                  - generic [ref=f56e155]: Completed
+                - generic [ref=f56e156]: 2m ago
+              - generic [ref=f56e157]:
+                - generic [ref=f56e159]:
+                  - generic [ref=f56e160]: "Order #S547"
+                  - generic [ref=f56e161]: Shipping
+                - generic [ref=f56e162]: 10m ago
+              - generic [ref=f56e163]:
+                - generic [ref=f56e165]:
+                  - generic [ref=f56e166]: "Order #S546"
+                  - generic [ref=f56e167]: Pending
+                - generic [ref=f56e168]: 1h ago
+          - generic [ref=f56e170]:
+            - generic [ref=f56e176]:
+              - paragraph [ref=f56e177]: Powered by
+              - paragraph [ref=f56e178]: Sagenex Engineering Team
+            - generic [ref=f56e179]:
+              - generic [ref=f56e180]: 15+
+              - generic [ref=f56e198]: Experts On Board
+    - region "Sagenex Builder Program by the numbers" [ref=f56e199]:
+      - generic [ref=f56e203]:
+        - generic [ref=f56e204]:
+          - heading "Who Can Apply?" [level=2] [ref=f56e205]
+          - paragraph [ref=f56e206]: Open for all Sagenex users and users referred by Sagenex.
+        - list [ref=f56e207]:
+          - listitem [ref=f56e208]:
+            - generic [ref=f56e214]:
+              - generic [ref=f56e215]: Startups
+              - generic [ref=f56e216]: Building the future
+          - listitem [ref=f56e217]:
+            - generic [ref=f56e224]:
+              - generic [ref=f56e225]: Small Businesses
+              - generic [ref=f56e226]: Going digital
+          - listitem [ref=f56e227]:
+            - generic [ref=f56e232]:
+              - generic [ref=f56e233]: Enterprises
+              - generic [ref=f56e234]: Scaling operations
+          - listitem [ref=f56e235]:
+            - generic [ref=f56e240]:
+              - generic [ref=f56e241]: Creators
+              - generic [ref=f56e242]: Turning ideas into products
+          - listitem [ref=f56e243]:
+            - generic [ref=f56e248]:
+              - generic [ref=f56e249]: Anyone
+              - generic [ref=f56e250]: With a vision
+      - generic [ref=f56e252]:
+        - generic [ref=f56e258]:
+          - generic [ref=f56e259]: 50+
+          - generic [ref=f56e260]: Projects Delivered
+        - generic [ref=f56e266]:
+          - generic [ref=f56e267]: 30+
+          - generic [ref=f56e268]: Happy Clients
+        - generic [ref=f56e274]:
+          - generic [ref=f56e275]: 15+
+          - generic [ref=f56e276]: Tech Experts
+        - generic [ref=f56e284]:
+          - generic [ref=f56e285]: 24/7
+          - generic [ref=f56e286]: Support Availability
+  - contentinfo [ref=f56e287]:
+    - generic [ref=f56e288]:
+      - generic [ref=f56e289]:
+        - paragraph [ref=f56e290]: Have an idea? Bring it.
+        - link "Apply to build" [ref=f56e291] [cursor=pointer]:
+          - /url: /apply
+      - generic [ref=f56e292]:
+        - navigation "Program" [ref=f56e293]:
+          - paragraph [ref=f56e294]: Program
+          - list [ref=f56e295]:
+            - listitem [ref=f56e296]:
+              - link "Overview" [ref=f56e297] [cursor=pointer]:
+                - /url: /program
+            - listitem [ref=f56e298]:
+              - link "What we build" [ref=f56e299] [cursor=pointer]:
+                - /url: /#build
+            - listitem [ref=f56e300]:
+              - link "Builder journey" [ref=f56e301] [cursor=pointer]:
+                - /url: /#journey
+            - listitem [ref=f56e302]:
+              - link "Who can apply" [ref=f56e303] [cursor=pointer]:
+                - /url: /#who
+        - navigation "Apply" [ref=f56e304]:
+          - paragraph [ref=f56e305]: Apply
+          - list [ref=f56e306]:
+            - listitem [ref=f56e307]:
+              - link "Start application" [ref=f56e308] [cursor=pointer]:
+                - /url: /apply
+            - listitem [ref=f56e309]:
+              - link "Eligibility" [ref=f56e310] [cursor=pointer]:
+                - /url: /program#eligibility
+            - listitem [ref=f56e311]:
+              - link "Referrals" [ref=f56e312] [cursor=pointer]:
+                - /url: /program#referrals
+        - navigation "Resources" [ref=f56e313]:
+          - paragraph [ref=f56e314]: Resources
+          - list [ref=f56e315]:
+            - listitem [ref=f56e316]:
+              - link "FAQ" [ref=f56e317] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=f56e318]: Support
+            - listitem [ref=f56e319]: Status
+        - navigation "Legal" [ref=f56e320]:
+          - paragraph [ref=f56e321]: Legal
+          - list [ref=f56e322]:
+            - listitem [ref=f56e323]:
+              - link "Privacy" [ref=f56e324] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f56e325]:
+              - link "Terms" [ref=f56e326] [cursor=pointer]:
+                - /url: /terms
+      - generic [ref=f56e327]:
+        - generic [ref=f56e328]:
+          - generic [ref=f56e329]: Sagnex
+          - generic [ref=f56e330]: SGXMeta
+        - paragraph [ref=f56e331]: © 2026 Sagnex. All rights reserved.
+        - paragraph [ref=f56e332]: Builder Program · Open

@@ -1,0 +1,71 @@
+/* ============================================================================
+ * NAVBAR — dark Sagenex header + mobile drawer (Radix Dialog) open/close motion.
+ * Radix stamps [data-state=open|closed] on the Overlay/Content; it holds the node
+ * mounted through the closing animation. Reduced-motion collapses to an instant swap.
+ * ========================================================================== */
+@keyframes nav-overlay-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes nav-overlay-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes nav-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes nav-panel-out {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.nav-overlay[data-state='open'] {
+  animation: nav-overlay-in 0.2s ease both;
+}
+
+.nav-overlay[data-state='closed'] {
+  animation: nav-overlay-out 0.18s ease both;
+}
+
+.nav-panel[data-state='open'] {
+  animation: nav-panel-in 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.nav-panel[data-state='closed'] {
+  animation: nav-panel-out 0.18s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-overlay,
+  .nav-panel {
+    animation: none !important;
+  }
+}

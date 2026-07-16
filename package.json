@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "lint:css": "stylelint \"**/*.css\"",
     "check:contrast": "node scripts/check-contrast.mjs",
+    "screenshot": "node scripts/screenshot.mjs",
     "test": "vitest run",
     "prepare": "husky"
   },
@@ -27,7 +28,6 @@
     "next-themes": "^0.4.6",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "remark-frontmatter": "^5.0.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -44,6 +44,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "husky": "^9.1.7",
     "lint-staged": "^15.3.0",
+    "playwright-core": "^1.61.1",
     "postcss": "^8.4.49",
     "stylelint": "^16.12.0",
     "stylelint-config-standard": "^36.0.1",

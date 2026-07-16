@@ -12,6 +12,41 @@
 
 ---
 
+## Rebrand in progress — "Dark Crimson" (started at §01 Hero)
+
+The brand is migrating from the light porcelain + ultramarine Manifest language toward a
+**dark-crimson** identity (near-black ground, crimson accent), matching the Sagenex reference.
+This is a deliberate, approved supersession of the light rules **for migrated surfaces only** —
+where the two conflict, the rebrand wins on those surfaces.
+
+- **Migrated:** §01 Hero (`app/_home/hero.tsx` + `styles/hero.css`). Palette is scoped to
+  `.hero-dark`, so it does not touch the rest of the site.
+- **Not yet migrated:** §02–§08 and the header/footer remain on the light Manifest language
+  below. Do not port crimson into them until each is intentionally migrated.
+
+**Dark-crimson tokens** (authored in `styles/hero.css`, scoped to `.hero-dark`):
+
+```css
+--h-bg:          #0B0809;  /* near-black ground (warm) */
+--h-ink:         #F6F3F4;  /* primary text */
+--h-sub:         #B8AFB3;  /* body / secondary */
+--h-muted:       #8B8388;  /* mono labels, captions */
+--h-solid:       #17131A;  /* solid inner panels */
+--h-crimson:     #F9425B;  /* bright accent — headline word, icons, active dots */
+--h-crimson-mid: #DD1C3C;  /* CTA gradient top */
+--h-crimson-deep:#AB0F27;  /* CTA gradient bottom (white label clears AA across the gradient) */
+--h-line:  rgb(255 255 255 / 9%);   /* hairlines */
+--h-line-2:rgb(255 255 255 / 16%);  /* stronger borders */
+```
+
+**What the rebrand relaxes for migrated surfaces** (still forbidden everywhere else): a bold
+**Geist Sans** display headline (not Instrument Serif), real `box-shadow` for glass elevation +
+the CTA glow, `backdrop-filter` glass, and 12–20px card/panel radii. These are documented as file-scoped
+lint exceptions at the top of `styles/hero.css`. Motion stays purposeful and
+`prefers-reduced-motion`-safe; the visualization's ambient drift is the one sanctioned loop here.
+
+---
+
 ## Positioning
 
 Sagnex Builder Program is not a SaaS marketing page. It is an application to a program —

@@ -18,7 +18,6 @@ export function Footer({ columns, ctaHref }: { columns: FooterColumn[]; ctaHref:
   return (
     <footer className="border-t border-mist">
       <div className="mx-auto w-full max-w-wide px-6 md:px-8">
-        {/* Row 1 — the closer. */}
         <div className="flex flex-col gap-6 py-16 md:flex-row md:items-center md:justify-between">
           <p className="font-display text-[40px] leading-[1.05] text-ink">Have an idea? Bring it.</p>
           <Link href={ctaHref} className={PRIMARY_BUTTON}>
@@ -26,7 +25,6 @@ export function Footer({ columns, ctaHref }: { columns: FooterColumn[]; ctaHref:
           </Link>
         </div>
 
-        {/* Row 2 — the link grid. */}
         <div className="grid grid-cols-1 gap-8 border-t border-mist py-14 md:grid-cols-2 lg:grid-cols-4">
           {columns.map((col) => (
             <nav key={col.heading} aria-label={col.heading}>
@@ -48,7 +46,6 @@ export function Footer({ columns, ctaHref }: { columns: FooterColumn[]; ctaHref:
           ))}
         </div>
 
-        {/* Row 3 — the baseline bar. */}
         <div className="flex flex-col items-center gap-4 border-t border-mist py-8 text-center md:flex-row md:justify-between md:text-left">
           <div className="flex items-baseline gap-2">
             <span className="font-display text-[20px] text-ink">Sagnex</span>

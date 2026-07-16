@@ -106,7 +106,6 @@ export function ApplyForm() {
             <m.div key="form" initial={false} exit={{ opacity: 0, y: 8 }} transition={{ duration: 0.25, ease: EASE }}>
               <form onSubmit={onSubmit} noValidate>
                 <div className="rounded border border-mist bg-paper-raised p-6 shadow-1 md:p-8">
-                  {/* Progress rail. */}
                   <div className="flex gap-1.5">
                     {[1, 2, 3, 4].map((s) => (
                       <div key={s} className="h-px flex-1 bg-mist">
@@ -129,7 +128,6 @@ export function ApplyForm() {
                   ) : null}
 
                   <div className="mt-8 space-y-12">
-                    {/* 01 */}
                     <fieldset onFocusCapture={() => setActiveStep(1)}>
                       <legend className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate">
                         01 · What do you want built?
@@ -152,7 +150,6 @@ export function ApplyForm() {
                       </div>
                     </fieldset>
 
-                    {/* 02 */}
                     <fieldset onFocusCapture={() => setActiveStep(2)}>
                       <legend className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate">02 · Who is it for?</legend>
                       <div className="mt-6 space-y-6">
@@ -162,7 +159,6 @@ export function ApplyForm() {
                       </div>
                     </fieldset>
 
-                    {/* 03 */}
                     <fieldset onFocusCapture={() => setActiveStep(3)}>
                       <legend className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate">03 · What exists today?</legend>
                       <div className="mt-6 space-y-6">
@@ -171,7 +167,6 @@ export function ApplyForm() {
                       </div>
                     </fieldset>
 
-                    {/* 04 */}
                     <fieldset onFocusCapture={() => setActiveStep(4)}>
                       <legend className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate">04 · How did you hear about Sagnex?</legend>
                       <div className="mt-6 space-y-6">

@@ -8,6 +8,7 @@
 @import url('./tokens/forced-colors.css');
 @import url('./tokens/manifest.css'); /* Design Constitution — authoritative palette/display, loaded last */
 @import url('./hero.css'); /* Hero (§01) motion + utilities */
+@import url('./nav.css'); /* Navbar dark header + mobile drawer motion */
 @import url('./home.css'); /* Homepage §02–§03 reveal + column interaction */
 
 @tailwind base;

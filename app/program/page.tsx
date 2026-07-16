@@ -10,9 +10,7 @@ import { Breadcrumbs } from '@/components/navigation/breadcrumbs';
 import { BREADCRUMBS } from '@/config/breadcrumbs';
 import { site } from '@/config/site';
 
-// /program (§5.2) — the complete, unsummarised truth: what happens if you apply, in depth. Reuses
-// the layout primitives + Footer; it does NOT re-run the homepage's marketing sections. A document:
-// readable, printable, calm. Entrance reveals only. Route literals stay in config (§3.4).
+
 
 export function generateMetadata() {
   return generateMetadataFor.program();
@@ -157,7 +155,6 @@ export default function ProgramPage() {
         <div className="h-px w-full bg-mist" />
       </Container>
 
-      {/* 2 — Eligibility. */}
       <Section id="eligibility" labelledBy="eligibility-title" rhythm="tight">
         <Eyebrow>Eligibility</Eyebrow>
         <Display as="h2" size={3} id="eligibility-title" className="mt-6">
@@ -177,7 +174,6 @@ export default function ProgramPage() {
         <div className="h-px w-full bg-mist" />
       </Container>
 
-      {/* 3 — Referrals. */}
       <Section id="referrals" labelledBy="referrals-title" rhythm="tight">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
